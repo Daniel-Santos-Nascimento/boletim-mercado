@@ -1,11 +1,11 @@
 {
-  "data_boletim": "2026-12-02",
-  "gerado_em": "2026-12-02T03:40-03:00",
+  "data_boletim": "2026-12-03",
+  "gerado_em": "2026-12-03T08:03-03:00",
   "exemplo": false,
   "juros": {
     "selic": {
       "valor": 13.75,
-      "data": "2026-12-02",
+      "data": "2026-12-03",
       "hist": [
         15.0,
         15.0,
@@ -65,7 +65,7 @@
     },
     "cdi": {
       "valor": 13.65,
-      "data": "2026-11-30",
+      "data": "2026-12-01",
       "hist": [
         14.9,
         14.9,
@@ -77,11 +77,11 @@
         14.9,
         14.9,
         14.9,
-        14.9,
         14.65,
         14.65,
         14.65,
         14.65,
+        14.4,
         14.4,
         14.4,
         14.4,
@@ -106,8 +106,8 @@
       ]
     },
     "poupanca": {
-      "valor": 0.6202,
-      "data": "2026-11-01"
+      "valor": 0.6714,
+      "data": "2026-12-01"
     }
   },
   "inflacao": {
@@ -148,9 +148,9 @@
   },
   "cambio": {
     "dolar": {
-      "valor": 5.5686,
-      "data": "2026-12-01",
-      "var_pct": 0.33,
+      "valor": 5.5912,
+      "data": "2026-12-02",
+      "var_pct": 0.41,
       "hist": [
         5.0564,
         5.014,
@@ -181,13 +181,14 @@
         5.7446,
         5.543,
         5.5501,
-        5.5686
+        5.5686,
+        5.5912
       ]
     },
     "euro": {
-      "valor": 6.0553,
-      "data": "2026-12-01",
-      "var_pct": 0.27,
+      "valor": 6.0698,
+      "data": "2026-12-02",
+      "var_pct": 0.24,
       "hist": [
         5.6682,
         5.6317,
@@ -218,15 +219,16 @@
         6.3041,
         6.0646,
         6.0391,
-        6.0553
+        6.0553,
+        6.0698
       ]
     }
   },
   "bolsa": {
     "ibov": {
-      "valor": 174631.19,
-      "var_pct": -2.08,
-      "data": "2026-12-01",
+      "valor": 172625.31,
+      "var_pct": -1.15,
+      "data": "2026-12-02",
       "hist": [
         165528.92,
         167563.47,
@@ -247,13 +249,14 @@
         176799.84,
         176573.35,
         178348.24,
-        174631.18
+        174631.18,
+        172625.31
       ]
     },
     "ifix": {
-      "valor": 3615.97,
-      "var_pct": -2.04,
-      "data": "2026-12-01",
+      "valor": 3617.73,
+      "var_pct": 0.05,
+      "data": "2026-12-02",
       "hist": [
         3525.27,
         3558.43,
@@ -274,7 +277,8 @@
         3578.98,
         3664.06,
         3691.1,
-        3615.97
+        3615.97,
+        3617.73
       ]
     }
   },
@@ -334,146 +338,146 @@
   "destaques": {
     "altas": [
       {
-        "ticker": "ALLD3",
-        "nome": "Allied Tecnologia",
-        "preco": 8.27,
-        "var_pct": 8.67,
-        "financeiro": 39988758.0,
-        "logo": "https://icons.brapi.dev/icons/ALLD3.svg"
+        "ticker": "WIZC3",
+        "nome": "Wiz Co Participações e Corretagem de Seguros",
+        "preco": 6.8,
+        "var_pct": 6.25,
+        "financeiro": 67750440.0,
+        "logo": "https://icons.brapi.dev/icons/WIZC3.svg"
       },
       {
-        "ticker": "HBRE3",
-        "nome": "Hbr Realty Empreendimentos Imobiliarios",
-        "preco": 1.53,
-        "var_pct": 6.99,
-        "financeiro": 4224330.0,
-        "logo": "https://icons.brapi.dev/icons/HBRE3.svg"
+        "ticker": "EMBJ3",
+        "nome": "Embraer",
+        "preco": 110.39,
+        "var_pct": 3.47,
+        "financeiro": 722171380.0,
+        "logo": "https://icons.brapi.dev/icons/EMBJ3.svg"
       },
       {
-        "ticker": "LJQQ3",
-        "nome": "Lojas Quero-quero",
-        "preco": 1.54,
-        "var_pct": 6.21,
-        "financeiro": 10888878.0,
-        "logo": "https://icons.brapi.dev/icons/LJQQ3.svg"
+        "ticker": "HAPV3",
+        "nome": "Hapvida Participacoes e Investimentos",
+        "preco": 7.31,
+        "var_pct": 2.24,
+        "financeiro": 81106643.0,
+        "logo": "https://icons.brapi.dev/icons/HAPV3.svg"
       },
       {
-        "ticker": "MLAS3",
-        "nome": "Grupo Multi",
-        "preco": 2.44,
-        "var_pct": 6.09,
-        "financeiro": 9858332.0,
-        "logo": "https://icons.brapi.dev/icons/MLAS3.svg"
+        "ticker": "VIVT3",
+        "nome": "Telefônica Brasil",
+        "preco": 35.19,
+        "var_pct": 2.03,
+        "financeiro": 195378399.0,
+        "logo": "https://icons.brapi.dev/icons/VIVT3.svg"
       },
       {
-        "ticker": "PCAR3",
-        "nome": "Cia Brasileira de Distribuicao",
-        "preco": 3.94,
-        "var_pct": 5.07,
-        "financeiro": 86388440.0,
-        "logo": "https://icons.brapi.dev/icons/PCAR3.svg"
+        "ticker": "OPCT3",
+        "nome": "Oceanpact Servicos Maritimos",
+        "preco": 8.96,
+        "var_pct": 1.93,
+        "financeiro": 31041920.000000004,
+        "logo": "https://icons.brapi.dev/icons/OPCT3.svg"
       }
     ],
     "baixas": [
       {
-        "ticker": "AZEV3",
-        "nome": "Azevedo e Travassos",
-        "preco": 11.5,
-        "var_pct": -18.79,
-        "financeiro": 25419600.0,
-        "logo": "https://icons.brapi.dev/icons/AZEV3.svg"
+        "ticker": "LJQQ3",
+        "nome": "Lojas Quero-quero",
+        "preco": 1.32,
+        "var_pct": -14.29,
+        "financeiro": 10603032.0,
+        "logo": "https://icons.brapi.dev/icons/LJQQ3.svg"
+      },
+      {
+        "ticker": "MGLU3",
+        "nome": "Magazine Luiza",
+        "preco": 10.7,
+        "var_pct": -11.13,
+        "financeiro": 657735420.0,
+        "logo": "https://icons.brapi.dev/icons/MGLU3.svg"
+      },
+      {
+        "ticker": "GRND3",
+        "nome": "Grendene",
+        "preco": 3.77,
+        "var_pct": -8.5,
+        "financeiro": 10491533.0,
+        "logo": "https://icons.brapi.dev/icons/GRND3.svg"
+      },
+      {
+        "ticker": "CSNA3",
+        "nome": "Cia Siderurgica Nacional",
+        "preco": 3.5,
+        "var_pct": -8.14,
+        "financeiro": 95121950.0,
+        "logo": "https://icons.brapi.dev/icons/CSNA3.svg"
       },
       {
         "ticker": "MOVI3",
         "nome": "Movida Participacoes",
-        "preco": 7.05,
-        "var_pct": -12.53,
-        "financeiro": 173724690.0,
+        "preco": 6.52,
+        "var_pct": -7.52,
+        "financeiro": 115261863.99999999,
         "logo": "https://icons.brapi.dev/icons/MOVI3.svg"
-      },
-      {
-        "ticker": "SIMH3",
-        "nome": "Simpar",
-        "preco": 7.23,
-        "var_pct": -10.96,
-        "financeiro": 64602942.00000001,
-        "logo": "https://icons.brapi.dev/icons/SIMH3.svg"
-      },
-      {
-        "ticker": "RENT3",
-        "nome": "Localiza Rent A Car",
-        "preco": 31.6,
-        "var_pct": -9.38,
-        "financeiro": 669382800.0,
-        "logo": "https://icons.brapi.dev/icons/RENT3.svg"
-      },
-      {
-        "ticker": "SBFG3",
-        "nome": "Grupo Sbf",
-        "preco": 4.67,
-        "var_pct": -8.43,
-        "financeiro": 38893161.0,
-        "logo": "https://icons.brapi.dev/icons/SBFG3.svg"
       }
     ],
     "negociadas": [
       {
         "ticker": "PETR4",
         "nome": "Petroleo Brasileiro Petrobras",
-        "preco": 41.79,
-        "var_pct": -0.1,
-        "financeiro": 2198521752.0,
+        "preco": 41.81,
+        "var_pct": 0.05,
+        "financeiro": 2000692120.0,
         "logo": "https://icons.brapi.dev/icons/PETR4.svg"
-      },
-      {
-        "ticker": "BBAS3",
-        "nome": "Bco Brasil",
-        "preco": 17.15,
-        "var_pct": 2.82,
-        "financeiro": 1247677935.0,
-        "logo": "https://icons.brapi.dev/icons/BBAS3.svg"
-      },
-      {
-        "ticker": "B3SA3",
-        "nome": "B3 Brasil. Bolsa. Balcão",
-        "preco": 16.55,
-        "var_pct": -4.06,
-        "financeiro": 1016436455.0,
-        "logo": "https://icons.brapi.dev/icons/B3SA3.svg"
-      },
-      {
-        "ticker": "ITUB4",
-        "nome": "Itau Unibanco Holding",
-        "preco": 42.34,
-        "var_pct": -3.38,
-        "financeiro": 944237042.0000001,
-        "logo": "https://icons.brapi.dev/icons/ITUB4.svg"
       },
       {
         "ticker": "VALE3",
         "nome": "Vale",
-        "preco": 57.09,
-        "var_pct": -0.89,
-        "financeiro": 894703062.0,
+        "preco": 57.25,
+        "var_pct": 0.28,
+        "financeiro": 1053548850.0,
         "logo": "https://icons.brapi.dev/icons/VALE3.svg"
+      },
+      {
+        "ticker": "ITUB4",
+        "nome": "Itau Unibanco Holding",
+        "preco": 41.34,
+        "var_pct": -2.36,
+        "financeiro": 997067058.0000001,
+        "logo": "https://icons.brapi.dev/icons/ITUB4.svg"
+      },
+      {
+        "ticker": "BPAC11",
+        "nome": "Bco Btg Pactual",
+        "preco": 59,
+        "var_pct": 1.11,
+        "financeiro": 786611600,
+        "logo": "https://icons.brapi.dev/icons/BPAC11.svg"
+      },
+      {
+        "ticker": "BBDC4",
+        "nome": "Bco Bradesco",
+        "preco": 14.92,
+        "var_pct": -3.24,
+        "financeiro": 725106032.0,
+        "logo": "https://icons.brapi.dev/icons/BBDC4.svg"
       }
     ]
   },
   "cripto": [
     {
       "nome": "Bitcoin",
-      "valor": 334430,
-      "var_pct": -0.34
+      "valor": 296087,
+      "var_pct": -11.17
     },
     {
       "nome": "Ethereum",
-      "valor": 9317.95,
-      "var_pct": -1.14
+      "valor": 8513.16,
+      "var_pct": -8.54
     },
     {
       "nome": "Solana",
-      "valor": 403.84,
-      "var_pct": -0.58
+      "valor": 360.82,
+      "var_pct": -10.63
     }
   ],
   "fatos_relevantes": [
@@ -630,73 +634,85 @@
   ],
   "manchetes": [
     {
-      "titulo": "“Nunca parou de aprender e ensinar”: sucessor de Buffett publica carta de despedida",
-      "link": "https://www.infomoney.com.br/mercados/nunca-parou-de-aprender-e-ensinar-sucessor-de-buffett-publica-carta-de-despedida/",
+      "titulo": "Engie (EGIE3) arremata projetos de armazenamento de energia na Bahia",
+      "link": "https://www.infomoney.com.br/mercados/engie-egie3-arremata-projetos-de-armazenamento-de-energia-na-bahia/",
       "fonte": "InfoMoney",
-      "quando": "2026-12-01T21:31-03:00"
+      "quando": "2026-12-03T08:02-03:00"
     },
     {
-      "titulo": "Por que Warren Buffett nunca trocou a casa que comprou em 1958",
-      "link": "https://www.infomoney.com.br/mercados/por-que-buffett-ainda-vive-em-casa-de-us-13-mi-que-comprou-em-1958/",
+      "titulo": "Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta quinta",
+      "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-03122026/",
       "fonte": "InfoMoney",
-      "quando": "2026-12-01T21:17-03:00"
+      "quando": "2026-12-03T07:57-03:00"
     },
     {
-      "titulo": "Estudo da Firjan estima que El Niño pode reduzir PIB em 1,1%",
-      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/estudo-da-firjan-estima-que-el-nino-pode-reduzir-pib-em-11",
-      "fonte": "Agência Brasil",
-      "quando": "2026-12-01T19:47-03:00"
+      "titulo": "CPFL (CPFE3) vence leilão com projeto de armazenamento e receita anual de R$ 74 mi",
+      "link": "https://www.infomoney.com.br/mercados/cpfl-cpfe3-vence-leilao-com-projeto-de-armazenamento-e-receita-anual-de-r-74-mi/",
+      "fonte": "InfoMoney",
+      "quando": "2026-12-03T07:47-03:00"
     },
     {
-      "titulo": "Dólar aproxima-se de R$ 5,60 e interrompe sequência de quedas",
-      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-aproxima-se-de-r-560-e-interrompe-sequencia-de-quedas",
-      "fonte": "Agência Brasil",
-      "quando": "2026-12-01T19:40-03:00"
-    },
-    {
-      "titulo": "Bolsas de NY fecham em alta com apoio do setor de tecnologia",
-      "link": "https://www.moneytimes.com.br/bolsas-de-ny-fecham-em-alta-com-apoio-do-setor-de-tecnologia-davs/",
+      "titulo": "OceanPact (OPCT3) aprova emissão de R$ 500 milhões em debêntures para reorganizar dívidas e reforçar caixa",
+      "link": "https://www.moneytimes.com.br/oceanpact-opct3-aprova-emissao-de-r-500-milhoes-em-debentures-para-reorganizar-dividas-e-reforcar-caixa-bdap/",
       "fonte": "Money Times",
-      "quando": "2026-12-01T18:42-03:00"
+      "quando": "2026-12-03T07:42-03:00"
     },
     {
-      "titulo": "Itaú BBA escolhe três ações de bancos para apostar em 2027 — e o Inter é uma delas; confira",
-      "link": "https://www.moneytimes.com.br/itau-bba-escolhe-tres-acoes-de-bancos-para-apostar-em-2027-e-o-inter-e-uma-delas-confira-miql/",
+      "titulo": "Produção industrial e falas de Lula mexem com a véspera do payroll; Ibovespa em dólar cai nesta quinta-feira (3)",
+      "link": "https://www.moneytimes.com.br/producao-industrial-e-falas-de-lula-mexem-com-a-vespera-do-payroll-ibovespa-em-dolar-cai-nesta-quinta-feira-3-rens/",
       "fonte": "Money Times",
-      "quando": "2026-12-01T18:33-03:00"
+      "quando": "2026-12-03T07:16-03:00"
     },
     {
-      "titulo": "O que os banqueiros falaram de Trabuco e por que 2027 continua preocupando",
-      "link": "https://www.seudinheiro.com/2026/bolsa-dolar/o-que-os-banqueiros-falaram-de-trabuco-e-por-que-2027-continua-preocupando/",
-      "fonte": "Seu Dinheiro",
-      "quando": "2026-12-01T18:30-03:00"
-    },
-    {
-      "titulo": "El Niño pode atrapalhar a safra, mas não tira o brilho desta ação do agro aos olhos do Santander",
-      "link": "https://www.seudinheiro.com/2026/bolsa-dolar/el-nino-pode-atrapalhar-a-safra-mas-nao-tira-o-brilho-desta-acao-aos-olhos-do-santander-lils/",
-      "fonte": "Seu Dinheiro",
-      "quando": "2026-12-01T18:20-03:00"
-    },
-    {
-      "titulo": "Ibovespa fecha em queda e perde os 175 mil pontos após discurso de Trabuco",
-      "link": "https://www.moneytimes.com.br/ibovespa-01-12-2026-davs/",
+      "titulo": "Tempo real: Ibovespa acompanha dados de produção industrial",
+      "link": "https://www.moneytimes.com.br/tempo-real-ibovespa-3-12-26-lils-davs/",
       "fonte": "Money Times",
-      "quando": "2026-12-01T18:17-03:00"
+      "quando": "2026-12-03T06:00-03:00"
     },
     {
-      "titulo": "Sinal 5G supera meta e alcança mais de 160 milhões de brasileiros",
-      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/sinal-5g-supera-meta-e-alcanca-mais-de-160-milhoes-de-brasileiros",
+      "titulo": "Saque-aniversário FGTS 2027: veja calendário completo e valores",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/saque-aniversario-fgts-2027-veja-calendario-completo-e-valores",
       "fonte": "Agência Brasil",
-      "quando": "2026-12-01T17:58-03:00"
+      "quando": "2026-12-02T21:43-03:00"
     },
     {
-      "titulo": "Trabuco estreia como futuro ministro da Fazenda com recado ao mercado: “não vamos começar do zero”",
-      "link": "https://www.seudinheiro.com/2026/bolsa-dolar/trabuco-estreia-como-futuro-ministro-da-fazenda-com-recado-ao-mercado-nao-vamos-comecar-do-zero/",
+      "titulo": "Durigan dividirá com Trabuco decisões sobre nova PEC fiscal",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/durigan-dividira-com-trabuco-decisoes-sobre-nova-pec-fiscal",
+      "fonte": "Agência Brasil",
+      "quando": "2026-12-02T17:25-03:00"
+    },
+    {
+      "titulo": "Fazenda mantém previsão de PIB em 1,9%, mas vê risco de queda",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fazenda-mantem-previsao-de-pib-em-19-mas-ve-risco-de-queda",
+      "fonte": "Agência Brasil",
+      "quando": "2026-12-02T16:46-03:00"
+    },
+    {
+      "titulo": "Desaceleração da economia acima do esperado pesa no Ibovespa e contrata fantasma para 2027",
+      "link": "https://www.seudinheiro.com/2026/bolsa-dolar/o-mercado-torcia-pela-desaceleracao-da-economia-mas-nao-contava-com-esse-fantasma-para-2027-jcav/",
       "fonte": "Seu Dinheiro",
-      "quando": "2026-12-01T14:19-03:00"
+      "quando": "2026-12-02T13:35-03:00"
+    },
+    {
+      "titulo": "Virada de página: FII vende galpões por R$ 526 milhões e prepara chegada de novos ativos; veja o lucro por cota",
+      "link": "https://www.seudinheiro.com/2026/bolsa-dolar/virada-de-pagina-fii-vende-galpoes-por-r-526-milhoes-e-prepara-chegada-de-novos-ativos-veja-o-lucro-por-cota-igdl/",
+      "fonte": "Seu Dinheiro",
+      "quando": "2026-12-02T11:18-03:00"
+    },
+    {
+      "titulo": "ETF de renda fixa, de ações ou global? Como escolher os fundos de índice que devem compor sua carteira",
+      "link": "https://www.seudinheiro.com/2026/bolsa-dolar/etf-de-renda-fixa-de-acoes-ou-global-como-escolher-os-fundos-de-indice-que-devem-compor-sua-carteira-mlim/",
+      "fonte": "Seu Dinheiro",
+      "quando": "2026-12-02T06:20-03:00"
     }
   ],
   "oficiais": [
+    {
+      "titulo": "BC divulga Ata da 67ª reunião do Comef",
+      "link": "https://www.bcb.gov.br//detalhenoticia/21340/nota",
+      "fonte": "Banco Central",
+      "quando": "2026-12-02T08:02-03:00"
+    },
     {
       "titulo": "BC divulga Estatísticas Fiscais à imprensa",
       "link": "https://www.bcb.gov.br//detalhenoticia/21339/nota",
@@ -708,16 +724,10 @@
       "link": "https://www.bcb.gov.br//detalhenoticia/21338/nota",
       "fonte": "Banco Central",
       "quando": "2026-11-27T08:32-03:00"
-    },
-    {
-      "titulo": "BC divulga Estatísticas do Setor Externo à imprensa",
-      "link": "https://www.bcb.gov.br//detalhenoticia/21331/nota",
-      "fonte": "Banco Central",
-      "quando": "2026-11-26T08:34-03:00"
     }
   ],
-  "fiis_total": 314,
-  "acoes_total": 345,
+  "fiis_total": 315,
+  "acoes_total": 344,
   "fundamentos": 467,
   "erros": [
     "Notícias CVM: 404 Client Error:  for url: https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/RSS"
