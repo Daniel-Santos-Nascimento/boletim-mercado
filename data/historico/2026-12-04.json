@@ -1,6 +1,6 @@
 {
   "data_boletim": "2026-12-04",
-  "gerado_em": "2026-12-04T14:47-03:00",
+  "gerado_em": "2026-12-04T21:44-03:00",
   "exemplo": false,
   "juros": {
     "selic": {
@@ -227,11 +227,10 @@
   },
   "bolsa": {
     "ibov": {
-      "valor": 171481.6,
-      "var_pct": 0.46,
+      "valor": 170284.48,
+      "var_pct": -0.25,
       "data": "2026-12-04",
       "hist": [
-        167563.47,
         166191.45,
         168498.45,
         172236.05,
@@ -252,15 +251,14 @@
         174631.18,
         172625.31,
         170703.08,
-        171468.5781
+        170284.48
       ]
     },
     "ifix": {
-      "valor": 3590.84,
-      "var_pct": 0.21,
+      "valor": 3591.3,
+      "var_pct": 0.22,
       "data": "2026-12-04",
       "hist": [
-        3558.43,
         3602.02,
         3628.2,
         3590.39,
@@ -280,7 +278,8 @@
         3691.1,
         3615.97,
         3617.73,
-        3583.26
+        3583.26,
+        3591.3
       ]
     }
   },
@@ -342,125 +341,125 @@
       {
         "ticker": "AZEV3",
         "nome": "Azevedo e Travassos",
-        "preco": 11.31,
-        "var_pct": 8.75,
-        "financeiro": 9027642.0,
+        "preco": 11.23,
+        "var_pct": 7.98,
+        "financeiro": 17588426.0,
         "logo": "https://icons.brapi.dev/icons/AZEV3.svg"
+      },
+      {
+        "ticker": "SYNE3",
+        "nome": "Syn Prop e Tech",
+        "preco": 2.79,
+        "var_pct": 4.89,
+        "financeiro": 2789721.0,
+        "logo": "https://icons.brapi.dev/icons/SYNE3.svg"
+      },
+      {
+        "ticker": "BRKM5",
+        "nome": "Braskem",
+        "preco": 2.02,
+        "var_pct": 4.66,
+        "financeiro": 8256750.0,
+        "logo": "https://icons.brapi.dev/icons/BRKM5.svg"
       },
       {
         "ticker": "LIGT3",
         "nome": "Light",
-        "preco": 2.48,
-        "var_pct": 6.44,
-        "financeiro": 13027936.0,
+        "preco": 2.43,
+        "var_pct": 4.29,
+        "financeiro": 16209558.000000002,
         "logo": "https://icons.brapi.dev/icons/LIGT3.svg"
       },
       {
         "ticker": "BMOB3",
         "nome": "Bemobi Mobile Tech",
-        "preco": 27.53,
-        "var_pct": 5.76,
-        "financeiro": 13018937.0,
+        "preco": 27.12,
+        "var_pct": 4.19,
+        "financeiro": 25837224.0,
         "logo": "https://icons.brapi.dev/icons/BMOB3.svg"
-      },
-      {
-        "ticker": "MELK3",
-        "nome": "Melnick Desenvolvimento Imobiliário",
-        "preco": 2.28,
-        "var_pct": 5.56,
-        "financeiro": 1159380.0,
-        "logo": "https://icons.brapi.dev/icons/MELK3.svg"
-      },
-      {
-        "ticker": "HAPV3",
-        "nome": "Hapvida Participacoes e Investimentos",
-        "preco": 7.53,
-        "var_pct": 5.31,
-        "financeiro": 45940530.0,
-        "logo": "https://icons.brapi.dev/icons/HAPV3.svg"
       }
     ],
     "baixas": [
       {
         "ticker": "DASA3",
         "nome": "Diagnosticos da America",
-        "preco": 3.41,
-        "var_pct": -8.09,
-        "financeiro": 3371126.0,
+        "preco": 3.37,
+        "var_pct": -9.16,
+        "financeiro": 6844470.0,
         "logo": "https://icons.brapi.dev/icons/DASA3.svg"
       },
       {
         "ticker": "POMO4",
         "nome": "Marcopolo",
-        "preco": 3.22,
-        "var_pct": -5.57,
-        "financeiro": 69246744.0,
+        "preco": 3.16,
+        "var_pct": -7.33,
+        "financeiro": 117340912.0,
         "logo": "https://icons.brapi.dev/icons/POMO4.svg"
       },
       {
-        "ticker": "POMO3",
-        "nome": "Marcopolo",
-        "preco": 3.05,
-        "var_pct": -4.69,
-        "financeiro": 7106500.0,
-        "logo": "https://icons.brapi.dev/icons/POMO3.svg"
+        "ticker": "OBTC3",
+        "nome": "Oranjebtc Educação e Investimento",
+        "preco": 4.69,
+        "var_pct": -6.39,
+        "financeiro": 9637950.0,
+        "logo": "https://icons.brapi.dev/icons/OBTC3.svg"
       },
       {
         "ticker": "QUAL3",
         "nome": "Qualicorp Consultoria e Corretora de Seguros",
-        "preco": 1.84,
-        "var_pct": -4.17,
-        "financeiro": 4720888.0,
+        "preco": 1.8,
+        "var_pct": -6.25,
+        "financeiro": 9586620.0,
         "logo": "https://icons.brapi.dev/icons/QUAL3.svg"
       },
       {
-        "ticker": "HBRE3",
-        "nome": "Hbr Realty Empreendimentos Imobiliarios",
-        "preco": 1.43,
-        "var_pct": -4.03,
-        "financeiro": 1738165.0,
-        "logo": "https://icons.brapi.dev/icons/HBRE3.svg"
+        "ticker": "POMO3",
+        "nome": "Marcopolo",
+        "preco": 3.01,
+        "var_pct": -5.94,
+        "financeiro": 15326919.999999998,
+        "logo": "https://icons.brapi.dev/icons/POMO3.svg"
       }
     ],
     "negociadas": [
       {
         "ticker": "PETR4",
         "nome": "Petroleo Brasileiro Petrobras",
-        "preco": 41.52,
-        "var_pct": 0.31,
-        "financeiro": 1874499288.0000002,
+        "preco": 41.78,
+        "var_pct": 0.94,
+        "financeiro": 2375794632.0,
         "logo": "https://icons.brapi.dev/icons/PETR4.svg"
       },
       {
         "ticker": "EMBJ3",
         "nome": "Embraer",
-        "preco": 111.51,
-        "var_pct": -0.05,
-        "financeiro": 578101293.0,
+        "preco": 111.5,
+        "var_pct": -0.06,
+        "financeiro": 786521000.0,
         "logo": "https://icons.brapi.dev/icons/EMBJ3.svg"
       },
       {
         "ticker": "ITUB4",
         "nome": "Itau Unibanco Holding",
-        "preco": 40.99,
-        "var_pct": 0.84,
-        "financeiro": 496659434.0,
+        "preco": 40.81,
+        "var_pct": 0.39,
+        "financeiro": 769052207.0,
         "logo": "https://icons.brapi.dev/icons/ITUB4.svg"
       },
       {
         "ticker": "VALE3",
         "nome": "Vale",
-        "preco": 58.36,
-        "var_pct": 1.06,
-        "financeiro": 363740372.0,
+        "preco": 58.4,
+        "var_pct": 1.13,
+        "financeiro": 711767520.0,
         "logo": "https://icons.brapi.dev/icons/VALE3.svg"
       },
       {
         "ticker": "BPAC11",
         "nome": "Bco Btg Pactual",
-        "preco": 58.19,
-        "var_pct": 0.24,
-        "financeiro": 313260046.0,
+        "preco": 56.95,
+        "var_pct": -1.89,
+        "financeiro": 710906850.0,
         "logo": "https://icons.brapi.dev/icons/BPAC11.svg"
       }
     ]
@@ -468,18 +467,18 @@
   "cripto": [
     {
       "nome": "Bitcoin",
-      "valor": 285951,
-      "var_pct": -4.64
+      "valor": 254031,
+      "var_pct": -15.41
     },
     {
       "nome": "Ethereum",
-      "valor": 8801.46,
-      "var_pct": -2.99
+      "valor": 8004.54,
+      "var_pct": -12.57
     },
     {
       "nome": "Solana",
-      "valor": 364.22,
-      "var_pct": -5.27
+      "valor": 322.01,
+      "var_pct": -18.04
     }
   ],
   "fatos_relevantes": [
@@ -636,76 +635,76 @@
   ],
   "manchetes": [
     {
-      "titulo": "Analistas elegem 10 fundos imobiliários para investir até o fim do ano; veja lista",
-      "link": "https://www.infomoney.com.br/onde-investir/analistas-elegem-10-fundos-imobiliarios-para-investir-ate-o-fim-do-ano-veja-lista/",
+      "titulo": "RD Saúde (RADL3) aprova R$ 165,8 mi em proventos",
+      "link": "https://www.infomoney.com.br/mercados/rd-saude-radl3-aprova-r-1658-mi-em-proventos/",
       "fonte": "InfoMoney",
-      "quando": "2026-12-04T14:30-03:00"
+      "quando": "2026-12-04T21:29-03:00"
     },
     {
-      "titulo": "Desafio para a Previdência: pirâmide etária do Brasil assume forma de barril",
-      "link": "https://www.infomoney.com.br/economia/desafio-para-a-previdencia-piramide-etaria-do-brasil-assume-forma-de-barril/",
-      "fonte": "InfoMoney",
-      "quando": "2026-12-04T14:22-03:00"
+      "titulo": "Após proibição das bets, 97% dos apostadores pararam ou reduziram jogo",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/apos-proibicao-das-bets-97-dos-apostadores-pararam-ou-reduziram-jogo",
+      "fonte": "Agência Brasil",
+      "quando": "2026-12-04T19:56-03:00"
     },
     {
-      "titulo": "Bolsas da Europa têm tom misto com alívio do petróleo e de olho em juros",
-      "link": "https://www.moneytimes.com.br/europa-4-12-26-lils/",
+      "titulo": "Dólar fecha acima de R$ 5,70 e sobe 3,5% na semana",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-fecha-acima-de-r-570-e-sobe-35-na-semana",
+      "fonte": "Agência Brasil",
+      "quando": "2026-12-04T19:43-03:00"
+    },
+    {
+      "titulo": "Casas Bahia (BHIA3) adia novamente divulgação de resultados do 3º trimestre",
+      "link": "https://www.infomoney.com.br/mercados/casas-bahia-bhia3-adia-novamente-divulgacao-de-resultados-do-3o-trimestre/",
+      "fonte": "InfoMoney",
+      "quando": "2026-12-04T19:38-03:00"
+    },
+    {
+      "titulo": "Nem payroll, nem Fed: o vilão que derrubou Wall Street foi outro — e também pressionou o Ibovespa",
+      "link": "https://www.seudinheiro.com/2026/bolsa-dolar/wall-street-4-12-26-lils/",
+      "fonte": "Seu Dinheiro",
+      "quando": "2026-12-04T19:33-03:00"
+    },
+    {
+      "titulo": "Alupar (ALUP11) e Comerc, da Vibra (VBBR3), vão estocar vento: empresas vencem leilão bilionário de baterias",
+      "link": "https://www.moneytimes.com.br/alupar-alup11-e-comerc-vao-estocar-vento-empresas-vencem-leilao-bilionario-de-baterias-rnda/",
       "fonte": "Money Times",
-      "quando": "2026-12-04T14:10-03:00"
+      "quando": "2026-12-04T19:26-03:00"
+    },
+    {
+      "titulo": "Nvidia anuncia que a divulgação do relatório 10-Q de resultados será adiada",
+      "link": "https://www.infomoney.com.br/mercados/nvidia-anuncia-que-a-divulgacao-do-relatorio-10-q-de-resultados-sera-adiada/",
+      "fonte": "InfoMoney",
+      "quando": "2026-12-04T19:25-03:00"
+    },
+    {
+      "titulo": "Bolsas de NY funcionarão 23 horas por dia a partir de domingo",
+      "link": "https://www.moneytimes.com.br/bolsas-de-ny-funcionarao-23-horas-por-dia-a-partir-de-domingo-pads/",
+      "fonte": "Money Times",
+      "quando": "2026-12-04T19:19-03:00"
+    },
+    {
+      "titulo": "Brasil pode virar a ‘Arábia Saudita do carbono’? B3, Fazenda e CVM se unem para tirar mercado do papel",
+      "link": "https://www.seudinheiro.com/2026/bolsa-dolar/brasil-pode-virar-a-arabia-saudita-do-carbono-b3-fazenda-e-cvm-se-unem-para-tirar-mercado-do-papel/",
+      "fonte": "Seu Dinheiro",
+      "quando": "2026-12-04T19:01-03:00"
+    },
+    {
+      "titulo": "B3 e Fazenda iniciam estudos para mercado regulado de carbono",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/b3-e-fazenda-iniciam-estudos-para-mercado-regulado-de-carbono",
+      "fonte": "Agência Brasil",
+      "quando": "2026-12-04T18:49-03:00"
+    },
+    {
+      "titulo": "Ibovespa tem 4º dia seguido de perdas com pressão de NY; dólar sobe a R$ 5,70",
+      "link": "https://www.moneytimes.com.br/ibovespa-4-12-26-lils/",
+      "fonte": "Money Times",
+      "quando": "2026-12-04T18:27-03:00"
     },
     {
       "titulo": "Quase R$ 800 milhões na mesa: o negócio que pode mudar a carteira do BTLG11",
       "link": "https://www.seudinheiro.com/2026/bolsa-dolar/quase-r-800-milhoes-na-mesa-o-negocio-que-pode-mudar-a-carteira-do-btlg11-igdl/",
       "fonte": "Seu Dinheiro",
       "quando": "2026-12-04T14:03-03:00"
-    },
-    {
-      "titulo": "Como a IA da Meta pode mexer com o negócio de anúncios do Mercado Livre",
-      "link": "https://www.infomoney.com.br/mercados/como-a-ia-da-meta-pode-mexer-com-o-negocio-de-anuncios-do-mercado-livre/",
-      "fonte": "InfoMoney",
-      "quando": "2026-12-04T14:00-03:00"
-    },
-    {
-      "titulo": "Brava (BRAV3) despenca após queda na produção, mas BBI vê problema passageiro; petróleo também pesa",
-      "link": "https://www.seudinheiro.com/2026/bolsa-dolar/brava-brav3-despenca-apos-queda-na-producao-mas-bbi-ve-problema-passageiro-petroleo-tambem-pesa/",
-      "fonte": "Seu Dinheiro",
-      "quando": "2026-12-04T13:03-03:00"
-    },
-    {
-      "titulo": "Nvidia (NVDA) afunda 10% em Wall Street após rumor sobre atraso de relatório trimestral",
-      "link": "https://www.moneytimes.com.br/nvidia-nvda-afunda-10-em-wall-street-apos-rumor-sobre-atraso-de-relatorio-trimestral/",
-      "fonte": "Money Times",
-      "quando": "2026-12-04T12:54-03:00"
-    },
-    {
-      "titulo": "Brava (BRAV3) despenca 6% após produzir menos em novembro; Bradesco BBI pede calma",
-      "link": "https://www.moneytimes.com.br/brava-brav3-despenca-6-apos-produzir-menos-em-novembro-bradesco-bbi-pede-calma-rnda/",
-      "fonte": "Money Times",
-      "quando": "2026-12-04T12:51-03:00"
-    },
-    {
-      "titulo": "IBGE: pobreza atinge menor valor da série histórica",
-      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ibge-pobreza-atinge-menor-valor-da-serie-historica",
-      "fonte": "Agência Brasil",
-      "quando": "2026-12-04T10:47-03:00"
-    },
-    {
-      "titulo": "Nível de ocupação de idosos cresce e é o mais alto da série histórica",
-      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/nivel-de-ocupacao-de-idosos-cresce-e-o-mais-alto-da-serie-historica",
-      "fonte": "Agência Brasil",
-      "quando": "2026-12-04T10:05-03:00"
-    },
-    {
-      "titulo": "Cibercrime provoca perdas de até R$ 57,8 bilhões no PIB brasileiro",
-      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cibercrime-provoca-perdas-de-ate-r-578-bilhoes-no-pib-brasileiro",
-      "fonte": "Agência Brasil",
-      "quando": "2026-12-04T08:02-03:00"
-    },
-    {
-      "titulo": "Brasil ainda é melhor que Argentina para investir — e essas são as 4 ações da Itaú Asset para isso",
-      "link": "https://www.seudinheiro.com/2026/bolsa-dolar/brasil-ainda-e-melhor-que-argentina-para-investir-e-essas-sao-as-4-acoes-da-itau-asset-para-isso-lils/",
-      "fonte": "Seu Dinheiro",
-      "quando": "2026-12-03T19:31-03:00"
     }
   ],
   "oficiais": [
@@ -729,9 +728,9 @@
     }
   ],
   "fiis_total": 316,
-  "acoes_total": 341,
+  "acoes_total": 342,
   "fundamentos": "em cache",
   "erros": [
-    "Notícias CVM: 404 Client Error:  for url: https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/RSS"
+    "Notícias CVM: 404 Client Error: Not Found for url: https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/RSS"
   ]
 }
