@@ -1,11 +1,11 @@
 {
-  "data_boletim": "2026-12-09",
-  "gerado_em": "2026-12-09T20:56-03:00",
+  "data_boletim": "2026-12-10",
+  "gerado_em": "2026-12-10T23:25-03:00",
   "exemplo": false,
   "juros": {
     "selic": {
       "valor": 13.75,
-      "data": "2026-12-09",
+      "data": "2026-12-10",
       "hist": [
         15.0,
         15.0,
@@ -71,7 +71,7 @@
     },
     "cdi": {
       "valor": 13.65,
-      "data": "2026-12-08",
+      "data": "2026-12-09",
       "hist": [
         14.9,
         14.9,
@@ -100,7 +100,7 @@
         13.9,
         13.9,
         13.9,
-        13.9,
+        13.65,
         13.65,
         13.65,
         13.65,
@@ -154,9 +154,9 @@
   },
   "cambio": {
     "dolar": {
-      "valor": 5.6853,
-      "data": "2026-12-09",
-      "var_pct": -1.51,
+      "valor": 5.7344,
+      "data": "2026-12-10",
+      "var_pct": 0.86,
       "hist": [
         5.5007,
         5.3346,
@@ -188,13 +188,14 @@
         5.6934,
         5.6706,
         5.7726,
-        5.6853
+        5.6853,
+        5.7344
       ]
     },
     "euro": {
-      "valor": 6.1867,
-      "data": "2026-12-09",
-      "var_pct": -1.46,
+      "valor": 6.1834,
+      "data": "2026-12-10",
+      "var_pct": -0.05,
       "hist": [
         6.1487,
         5.9449,
@@ -226,18 +227,17 @@
         6.1728,
         6.1617,
         6.2783,
-        6.1867
+        6.1867,
+        6.1834
       ]
     }
   },
   "bolsa": {
     "ibov": {
-      "valor": 168112.33,
-      "var_pct": 0.23,
-      "data": "2026-12-09",
+      "valor": 165566.44,
+      "var_pct": -1.51,
+      "data": "2026-12-10",
       "hist": [
-        172236.05,
-        171336.99,
         172060.43,
         171324.31,
         172457.76,
@@ -257,16 +257,15 @@
         170284.48,
         168866.78,
         167726.17,
-        168112.33
+        168112.33,
+        165566.43
       ]
     },
     "ifix": {
-      "valor": 3544.28,
-      "var_pct": -0.71,
-      "data": "2026-12-09",
+      "valor": 3514.7,
+      "var_pct": -0.83,
+      "data": "2026-12-10",
       "hist": [
-        3590.39,
-        3573.5,
         3598.12,
         3566.57,
         3615.23,
@@ -286,7 +285,8 @@
         3591.3,
         3584.52,
         3569.49,
-        3544.28
+        3544.28,
+        3514.7
       ]
     }
   },
@@ -346,146 +346,146 @@
   "destaques": {
     "altas": [
       {
-        "ticker": "AZEV3",
-        "nome": "Azevedo e Travassos",
-        "preco": 11.91,
-        "var_pct": 30.02,
-        "financeiro": 45587907.0,
-        "logo": "https://icons.brapi.dev/icons/AZEV3.svg"
+        "ticker": "MBRF3",
+        "nome": "Marfrig Global Foods",
+        "preco": 17.89,
+        "var_pct": 4.99,
+        "financeiro": 166804571.0,
+        "logo": "https://icons.brapi.dev/icons/MBRF3.svg"
       },
       {
-        "ticker": "HBRE3",
-        "nome": "Hbr Realty Empreendimentos Imobiliarios",
-        "preco": 1.48,
-        "var_pct": 7.25,
-        "financeiro": 1698892.0,
-        "logo": "https://icons.brapi.dev/icons/HBRE3.svg"
+        "ticker": "TUPY3",
+        "nome": "Tupy",
+        "preco": 20.81,
+        "var_pct": 1.96,
+        "financeiro": 30207796.0,
+        "logo": "https://icons.brapi.dev/icons/TUPY3.svg"
       },
       {
-        "ticker": "CASH3",
-        "nome": "Méliuz",
-        "preco": 3.78,
-        "var_pct": 6.78,
-        "financeiro": 5631822.0,
-        "logo": "https://icons.brapi.dev/icons/CASH3.svg"
+        "ticker": "TEND3",
+        "nome": "Construtora Tenda",
+        "preco": 14.55,
+        "var_pct": 1.11,
+        "financeiro": 47545035.0,
+        "logo": "https://icons.brapi.dev/icons/TEND3.svg"
       },
       {
-        "ticker": "OBTC3",
-        "nome": "Oranjebtc Educação e Investimento",
-        "preco": 5,
-        "var_pct": 6.38,
-        "financeiro": 5232000,
-        "logo": "https://icons.brapi.dev/icons/OBTC3.svg"
+        "ticker": "KEPL3",
+        "nome": "Kepler Weber",
+        "preco": 8.16,
+        "var_pct": 0.99,
+        "financeiro": 26276016.0,
+        "logo": "https://icons.brapi.dev/icons/KEPL3.svg"
       },
       {
-        "ticker": "VBBR3",
-        "nome": "Vibra Energia",
-        "preco": 33.63,
-        "var_pct": 6.19,
-        "financeiro": 627354198.0,
-        "logo": "https://icons.brapi.dev/icons/VBBR3.svg"
+        "ticker": "SMTO3",
+        "nome": "Sao Martinho",
+        "preco": 15.45,
+        "var_pct": 0.98,
+        "financeiro": 22312890.0,
+        "logo": "https://icons.brapi.dev/icons/SMTO3.svg"
       }
     ],
     "baixas": [
       {
-        "ticker": "CSAN3",
-        "nome": "Cosan",
-        "preco": 3.43,
-        "var_pct": -6.03,
-        "financeiro": 230477135.0,
-        "logo": "https://icons.brapi.dev/icons/CSAN3.svg"
-      },
-      {
-        "ticker": "LIGT3",
-        "nome": "Light",
-        "preco": 2.42,
-        "var_pct": -5.1,
-        "financeiro": 7393584.0,
-        "logo": "https://icons.brapi.dev/icons/LIGT3.svg"
-      },
-      {
-        "ticker": "POMO4",
-        "nome": "Marcopolo",
-        "preco": 3.05,
-        "var_pct": -4.98,
-        "financeiro": 93308955.0,
-        "logo": "https://icons.brapi.dev/icons/POMO4.svg"
+        "ticker": "AZEV3",
+        "nome": "Azevedo e Travassos",
+        "preco": 10.25,
+        "var_pct": -13.94,
+        "financeiro": 11291400.0,
+        "logo": "https://icons.brapi.dev/icons/AZEV3.svg"
       },
       {
         "ticker": "CSNA3",
         "nome": "Cia Siderurgica Nacional",
-        "preco": 3.16,
-        "var_pct": -4.24,
-        "financeiro": 87080752.0,
+        "preco": 2.89,
+        "var_pct": -8.54,
+        "financeiro": 65409659.0,
         "logo": "https://icons.brapi.dev/icons/CSNA3.svg"
       },
       {
-        "ticker": "PASS3",
-        "nome": "Compass Gas e Energia",
-        "preco": 22.47,
-        "var_pct": -3.27,
-        "financeiro": 44663619.0,
-        "logo": "https://icons.brapi.dev/icons/PASS3.svg"
+        "ticker": "CSAN3",
+        "nome": "Cosan",
+        "preco": 3.15,
+        "var_pct": -8.16,
+        "financeiro": 236867400.0,
+        "logo": "https://icons.brapi.dev/icons/CSAN3.svg"
+      },
+      {
+        "ticker": "RIAA3",
+        "nome": "Guararapes Confeccoes",
+        "preco": 5.04,
+        "var_pct": -7.52,
+        "financeiro": 23484384.0,
+        "logo": "https://icons.brapi.dev/icons/RIAA3.svg"
+      },
+      {
+        "ticker": "OBTC3",
+        "nome": "Oranjebtc Educação e Investimento",
+        "preco": 4.63,
+        "var_pct": -7.4,
+        "financeiro": 6538023.0,
+        "logo": "https://icons.brapi.dev/icons/OBTC3.svg"
       }
     ],
     "negociadas": [
       {
         "ticker": "PETR4",
         "nome": "Petroleo Brasileiro Petrobras",
-        "preco": 41.18,
-        "var_pct": 1.45,
-        "financeiro": 1303923520.0,
+        "preco": 41.42,
+        "var_pct": 0.58,
+        "financeiro": 1587665878.0,
         "logo": "https://icons.brapi.dev/icons/PETR4.svg"
       },
       {
         "ticker": "ITUB4",
         "nome": "Itau Unibanco Holding",
-        "preco": 38.87,
-        "var_pct": -0.69,
-        "financeiro": 1290927118.0,
+        "preco": 38.58,
+        "var_pct": -0.75,
+        "financeiro": 1174741710.0,
         "logo": "https://icons.brapi.dev/icons/ITUB4.svg"
       },
       {
         "ticker": "VALE3",
         "nome": "Vale",
-        "preco": 58.23,
-        "var_pct": -0.63,
-        "financeiro": 1118796282.0,
+        "preco": 57.33,
+        "var_pct": -1.55,
+        "financeiro": 1004949036.0,
         "logo": "https://icons.brapi.dev/icons/VALE3.svg"
-      },
-      {
-        "ticker": "BBDC4",
-        "nome": "Bco Bradesco",
-        "preco": 14.13,
-        "var_pct": 0.93,
-        "financeiro": 1061916129.0,
-        "logo": "https://icons.brapi.dev/icons/BBDC4.svg"
       },
       {
         "ticker": "BBAS3",
         "nome": "Bco Brasil",
-        "preco": 15.84,
-        "var_pct": -1.98,
-        "financeiro": 743227056.0,
+        "preco": 15.62,
+        "var_pct": -1.39,
+        "financeiro": 912184570.0,
         "logo": "https://icons.brapi.dev/icons/BBAS3.svg"
+      },
+      {
+        "ticker": "BPAC11",
+        "nome": "Bco Btg Pactual",
+        "preco": 54.16,
+        "var_pct": -2.9,
+        "financeiro": 871558968.0,
+        "logo": "https://icons.brapi.dev/icons/BPAC11.svg"
       }
     ]
   },
   "cripto": [
     {
       "nome": "Bitcoin",
-      "valor": 286607,
-      "var_pct": 6.21
+      "valor": 272061,
+      "var_pct": -2.13
     },
     {
       "nome": "Ethereum",
-      "valor": 8580.83,
-      "var_pct": 5.25
+      "valor": 8411.93,
+      "var_pct": 0.05
     },
     {
       "nome": "Solana",
-      "valor": 354.53,
-      "var_pct": 4.0
+      "valor": 336.25,
+      "var_pct": -2.88
     }
   ],
   "fatos_relevantes": [
@@ -588,100 +588,94 @@
   ],
   "manchetes": [
     {
-      "titulo": "Reforma tributária: Senado aprova CBS de 10,5% para 2027",
-      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/reforma-tributaria-senado-aprova-cbs-de-105-para-2027",
-      "fonte": "Agência Brasil",
-      "quando": "2026-12-09T20:48-03:00"
-    },
-    {
-      "titulo": "Copom cita cautela, mas parte dos economistas crê em cortes na Selic ainda em 2027",
-      "link": "https://www.infomoney.com.br/economia/selic-1375-economistas-divergem-cortes-pausa-2027/",
+      "titulo": "Reforma exigirá revisão completa para garantir competitividade, dizem tributaristas",
+      "link": "https://www.infomoney.com.br/minhas-financas/reforma-exigira-revisao-completa-para-garantir-competitividade-dizem-tributaristas/",
       "fonte": "InfoMoney",
-      "quando": "2026-12-09T20:29-03:00"
+      "quando": "2026-12-10T20:40-03:00"
     },
     {
-      "titulo": "Renda fixa carro-chefe e 15% em dólar: os destaques da Super Quarta no Onde Investir",
-      "link": "https://www.infomoney.com.br/onde-investir/onde-investir-2027-renda-fixa-exterior/",
-      "fonte": "InfoMoney",
-      "quando": "2026-12-09T20:21-03:00"
-    },
-    {
-      "titulo": "Dólar cai 0,70% e fecha abaixo de R$ 5,70 em dia de Copom",
-      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-070-e-fecha-abaixo-de-r-570-em-dia-de-copom",
+      "titulo": "Dólar sobe 1,71% e fecha próximo de R$ 5,80 em dia de aversão ao risco",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-sobe-171-e-fecha-proximo-de-r-580-em-dia-de-aversao-ao-risco",
       "fonte": "Agência Brasil",
-      "quando": "2026-12-09T19:58-03:00"
+      "quando": "2026-12-10T20:15-03:00"
     },
     {
-      "titulo": "Selic a 13,75%: Como o Ibovespa, os juros futuros e o dólar devem reagir ao Copom",
-      "link": "https://www.moneytimes.com.br/selic-a-1375-como-o-ibovespa-os-juros-futuros-e-o-dolar-devem-reagir-ao-copom-lils-2/",
-      "fonte": "Money Times",
-      "quando": "2026-12-09T19:57-03:00"
-    },
-    {
-      "titulo": "Entidades criticam manutenção dos juros e voltam a defender ajuste fiscal",
-      "link": "https://www.infomoney.com.br/economia/entidades-criticam-manutencao-dos-juros-e-voltam-a-defender-ajuste-fiscal/",
+      "titulo": "Reforma tira pedágio para negócios e turbina previdência: o 4º dia de Onde Investir",
+      "link": "https://www.infomoney.com.br/onde-investir/onde-investir-2027-reforma-tributaria-alta-renda-sucessao/",
       "fonte": "InfoMoney",
-      "quando": "2026-12-09T19:54-03:00"
+      "quando": "2026-12-10T20:07-03:00"
     },
     {
-      "titulo": "Como o Ibovespa vai reagir? EWZ tem reação tímida à manutenção da Selic",
-      "link": "https://www.moneytimes.com.br/como-o-ibovespa-vai-reagir-ewz-tem-reacao-timida-a-manutencao-da-selic/",
-      "fonte": "Money Times",
-      "quando": "2026-12-09T19:33-03:00"
-    },
-    {
-      "titulo": "Copom mantém juros básicos em 13,75% ao ano pela segunda vez seguida",
-      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/copom-mantem-juros-basicos-em-1375-ao-ano-por-segunda-vez-seguida",
+      "titulo": "Desoneração de gasolina e etanol é prorrogada até fim do ano",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/desoneracao-de-gasolina-e-etanol-e-prorrogada-ate-fim-do-ano",
       "fonte": "Agência Brasil",
-      "quando": "2026-12-09T18:57-03:00"
+      "quando": "2026-12-10T19:56-03:00"
     },
     {
-      "titulo": "Ibovespa ganha fôlego com Petrobras (PETR4) e fecha em alta; dólar cai à espera de Copom",
-      "link": "https://www.moneytimes.com.br/ibovespa-9-12-26-lils/",
+      "titulo": "Sob pressão: Ibovespa cai 1% com tropeço em pacote fiscal ‘diluído’ e tombo de Wall Street",
+      "link": "https://www.seudinheiro.com/2026/bolsa-dolar/sob-pressao-ibovespa-cai-1-com-tropeco-em-pacote-fiscal-diluido-e-tombo-de-wall-street/",
+      "fonte": "Seu Dinheiro",
+      "quando": "2026-12-10T19:21-03:00"
+    },
+    {
+      "titulo": "Wall Street fecha sessão em queda de 3% com perspectivas de um Fed mais agressivo em 2027",
+      "link": "https://www.moneytimes.com.br/wall-street-fecha-sessao-em-queda-de-cerca-de-3-com-perspectivas-de-um-fed-mais-agressivo-em-2027-davs/",
       "fonte": "Money Times",
-      "quando": "2026-12-09T18:25-03:00"
+      "quando": "2026-12-10T19:10-03:00"
     },
     {
-      "titulo": "Vibra (VBBR3) tem dia de estrela no Ibovespa e entra no radar dos dividendos; ação sobe até 6%",
-      "link": "https://www.seudinheiro.com/2026/bolsa-dolar/vibra-vbbr3-tem-dia-de-estrela-no-ibovespa-e-entra-no-radar-dos-dividendos-acao-sobe-ate-5-lils/",
-      "fonte": "Seu Dinheiro",
-      "quando": "2026-12-09T16:00-03:00"
+      "titulo": "Fazenda: Trabuco manterá chefes da Receita Federal e da PGFN",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fazenda-trabuco-mantera-chefes-da-receita-federal-e-da-pgfn",
+      "fonte": "Agência Brasil",
+      "quando": "2026-12-10T18:53-03:00"
     },
     {
-      "titulo": "Depois do HSLG11, outro fundo imobiliário pede despejo da Casas Bahia (BHIA3) — e disputa envolve quase R$ 60 milhões",
-      "link": "https://www.seudinheiro.com/2026/bolsa-dolar/depois-do-hslg11-outro-fundo-imobiliario-pede-despejo-da-casas-bahia-bhia3-e-disputa-envolve-quase-r-60-milhoes-igdl/",
-      "fonte": "Seu Dinheiro",
-      "quando": "2026-12-09T13:26-03:00"
+      "titulo": "Ibovespa cai 1,5% com pacote fiscal ‘desidratado’ e tombo de Wall Street; dólar sobe a R$ 5,78",
+      "link": "https://www.moneytimes.com.br/ibovespa-10-12-26-lils/",
+      "fonte": "Money Times",
+      "quando": "2026-12-10T18:30-03:00"
     },
     {
-      "titulo": "Neutro em ações e focado em IPCA+: veja onde investir em 2027, segundo a XP Investimentos",
-      "link": "https://www.seudinheiro.com/2026/bolsa-dolar/neutro-em-acoes-e-focado-em-ipca-veja-onde-investir-em-2027-segundo-a-xp-mlim/",
+      "titulo": "Serasa: inadimplência rural bate recorde de 9% e avança em todas as regiões",
+      "link": "https://www.moneytimes.com.br/serasa-inadimplencia-rural-bate-recorde-de-9-e-avanca-em-todas-as-regioes/",
+      "fonte": "Money Times",
+      "quando": "2026-12-10T17:57-03:00"
+    },
+    {
+      "titulo": "BofA vê oportunidade no Brasil mesmo com risco de recessão; aposta vai dos títulos públicos ao Ibovespa",
+      "link": "https://www.seudinheiro.com/2026/bolsa-dolar/bofa-ve-oportunidade-no-brasil-mesmo-com-risco-de-recessao-aposta-vai-dos-titulos-publicos-ao-ibovespa-mlim/",
       "fonte": "Seu Dinheiro",
-      "quando": "2026-12-08T19:01-03:00"
+      "quando": "2026-12-10T13:55-03:00"
+    },
+    {
+      "titulo": "Entre taxação e desconto na bolsa, BTG recalibra carteira de fundos para geração de renda; veja os escolhidos",
+      "link": "https://www.seudinheiro.com/2026/bolsa-dolar/entre-ameaca-de-taxacao-e-descontos-na-bolsa-btg-recalibra-carteira-de-fundos-para-geracao-de-renda-veja-os-escolhidos-igdl/",
+      "fonte": "Seu Dinheiro",
+      "quando": "2026-12-10T09:14-03:00"
     }
   ],
   "oficiais": [
+    {
+      "titulo": "BC publica metodologia do indicador de Liquidez de Curto Prazo Simplificado (LCRS) para instituições dos segmentos S3 e S4",
+      "link": "https://www.bcb.gov.br//detalhenoticia/21355/nota",
+      "fonte": "Banco Central",
+      "quando": "2026-12-10T18:01-03:00"
+    },
+    {
+      "titulo": "Gabriel Galípolo e Paulo Picchetti participam da coletiva de imprensa do Relatório de Política Monetária no dia 17/12",
+      "link": "https://www.bcb.gov.br//detalhenoticia/21353/nota",
+      "fonte": "Banco Central",
+      "quando": "2026-12-10T11:00-03:00"
+    },
     {
       "titulo": "Copom mantém a taxa Selic em 13,75% a.a.",
       "link": "https://www.bcb.gov.br//detalhenoticia/21352/nota",
       "fonte": "Banco Central",
       "quando": "2026-12-09T18:44-03:00"
-    },
-    {
-      "titulo": "BC moderniza Sistema de Séries Temporais e disponibiliza nova plataforma a partir de 15 de dezembro",
-      "link": "https://www.bcb.gov.br//detalhenoticia/21351/nota",
-      "fonte": "Banco Central",
-      "quando": "2026-12-09T15:23-03:00"
-    },
-    {
-      "titulo": "​BC divulga IC-Br de novembro",
-      "link": "https://www.bcb.gov.br//detalhenoticia/21350/nota",
-      "fonte": "Banco Central",
-      "quando": "2026-12-09T14:31-03:00"
     }
   ],
-  "fiis_total": 321,
-  "acoes_total": 337,
+  "fiis_total": 320,
+  "acoes_total": 336,
   "fundamentos": 468,
   "erros": [
     "Notícias CVM: 404 Client Error: Not Found for url: https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/RSS"
