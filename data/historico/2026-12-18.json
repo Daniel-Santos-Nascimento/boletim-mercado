@@ -1,6 +1,6 @@
 {
   "data_boletim": "2026-12-18",
-  "gerado_em": "2026-12-18T12:38-03:00",
+  "gerado_em": "2026-12-18T18:42-03:00",
   "exemplo": false,
   "juros": {
     "selic": {
@@ -153,9 +153,9 @@
   },
   "cambio": {
     "dolar": {
-      "valor": 5.7256,
-      "data": "2026-12-17",
-      "var_pct": -0.75,
+      "valor": 5.6807,
+      "data": "2026-12-18",
+      "var_pct": -0.78,
       "hist": [
         5.4935,
         5.4778,
@@ -188,13 +188,14 @@
         5.7686,
         5.7868,
         5.7691,
-        5.7256
+        5.7256,
+        5.6807
       ]
     },
     "euro": {
-      "valor": 6.127,
-      "data": "2026-12-17",
-      "var_pct": -0.61,
+      "valor": 6.0664,
+      "data": "2026-12-18",
+      "var_pct": -0.99,
       "hist": [
         6.15,
         6.1549,
@@ -227,14 +228,15 @@
         6.1961,
         6.2208,
         6.1643,
-        6.127
+        6.127,
+        6.0664
       ]
     }
   },
   "bolsa": {
     "ibov": {
-      "valor": 164294.7,
-      "var_pct": -0.44,
+      "valor": 165061.4,
+      "var_pct": 0.02,
       "data": "2026-12-18",
       "hist": [
         167537.95,
@@ -258,12 +260,12 @@
         162465.66,
         163610,
         165026.19,
-        164294.7031
+        165061.4063
       ]
     },
     "ifix": {
-      "valor": 3452.4,
-      "var_pct": 0.79,
+      "valor": 3468.77,
+      "var_pct": 1.27,
       "data": "2026-12-18",
       "hist": [
         3513.11,
@@ -340,146 +342,146 @@
   "destaques": {
     "altas": [
       {
-        "ticker": "CEAB3",
-        "nome": "Cea Modas",
-        "preco": 8.2,
-        "var_pct": 6.49,
-        "financeiro": 69516320.0,
-        "logo": "https://icons.brapi.dev/icons/CEAB3.svg"
-      },
-      {
-        "ticker": "ALLD3",
-        "nome": "Allied Tecnologia",
-        "preco": 7.57,
-        "var_pct": 3.27,
-        "financeiro": 2442082.0,
-        "logo": "https://icons.brapi.dev/icons/ALLD3.svg"
-      },
-      {
-        "ticker": "GMAT3",
-        "nome": "Grupo Mateus",
-        "preco": 4.29,
-        "var_pct": 2.88,
-        "financeiro": 4765332.0,
-        "logo": "https://icons.brapi.dev/icons/GMAT3.svg"
+        "ticker": "NATU3",
+        "nome": "Natura Cosmeticos",
+        "preco": 4.23,
+        "var_pct": 4.19,
+        "financeiro": 54248481.00000001,
+        "logo": null
       },
       {
         "ticker": "PINE4",
         "nome": "Bco Pine",
-        "preco": 10.94,
-        "var_pct": 2.63,
-        "financeiro": 3807120.0,
+        "preco": 11.09,
+        "var_pct": 4.03,
+        "financeiro": 11783125.0,
         "logo": "https://icons.brapi.dev/icons/PINE4.svg"
       },
       {
-        "ticker": "LREN3",
-        "nome": "Lojas Renner",
-        "preco": 8.97,
-        "var_pct": 2.51,
-        "financeiro": 55243539.00000001,
-        "logo": "https://icons.brapi.dev/icons/LREN3.svg"
+        "ticker": "ALLD3",
+        "nome": "Allied Tecnologia",
+        "preco": 7.6,
+        "var_pct": 3.68,
+        "financeiro": 7847760.0,
+        "logo": "https://icons.brapi.dev/icons/ALLD3.svg"
+      },
+      {
+        "ticker": "CSNA3",
+        "nome": "Cia Siderurgica Nacional",
+        "preco": 2.77,
+        "var_pct": 3.36,
+        "financeiro": 49033986.0,
+        "logo": "https://icons.brapi.dev/icons/CSNA3.svg"
+      },
+      {
+        "ticker": "ASAI3",
+        "nome": "Sendas Distribuidora",
+        "preco": 10.99,
+        "var_pct": 3.18,
+        "financeiro": 167495293.0,
+        "logo": "https://icons.brapi.dev/icons/ASAI3.svg"
       }
     ],
     "baixas": [
       {
         "ticker": "YDUQ3",
         "nome": "Yduqs Participacoes",
-        "preco": 9.69,
-        "var_pct": -10.86,
-        "financeiro": 13617357.0,
+        "preco": 9.81,
+        "var_pct": -9.75,
+        "financeiro": 42847137.0,
         "logo": "https://icons.brapi.dev/icons/YDUQ3.svg"
-      },
-      {
-        "ticker": "CSED3",
-        "nome": "Cruzeiro do Sul Educacional",
-        "preco": 3.1,
-        "var_pct": -9.36,
-        "financeiro": 1966640.0,
-        "logo": "https://icons.brapi.dev/icons/CSED3.svg"
-      },
-      {
-        "ticker": "PLPL3",
-        "nome": "Plano & Plano Desenvolvimento Imobiliário",
-        "preco": 4.32,
-        "var_pct": -5.47,
-        "financeiro": 5272128.0,
-        "logo": "https://icons.brapi.dev/icons/PLPL3.svg"
       },
       {
         "ticker": "TEND3",
         "nome": "Construtora Tenda",
-        "preco": 16.18,
-        "var_pct": -5.16,
-        "financeiro": 23310526.0,
+        "preco": 15.8,
+        "var_pct": -7.39,
+        "financeiro": 98253880.0,
         "logo": "https://icons.brapi.dev/icons/TEND3.svg"
       },
       {
         "ticker": "MRVE3",
         "nome": "Mrv Engenharia e Participacoes",
-        "preco": 4.86,
-        "var_pct": -5.08,
-        "financeiro": 33086880.000000004,
+        "preco": 4.77,
+        "var_pct": -6.84,
+        "financeiro": 110069180.99999999,
         "logo": "https://icons.brapi.dev/icons/MRVE3.svg"
+      },
+      {
+        "ticker": "CSED3",
+        "nome": "Cruzeiro do Sul Educacional",
+        "preco": 3.2,
+        "var_pct": -6.43,
+        "financeiro": 4514240.0,
+        "logo": "https://icons.brapi.dev/icons/CSED3.svg"
+      },
+      {
+        "ticker": "PLPL3",
+        "nome": "Plano & Plano Desenvolvimento Imobiliário",
+        "preco": 4.28,
+        "var_pct": -6.35,
+        "financeiro": 12390600.0,
+        "logo": "https://icons.brapi.dev/icons/PLPL3.svg"
       }
     ],
     "negociadas": [
       {
-        "ticker": "RAIZ44",
-        "nome": "Raizen",
-        "preco": 18.29,
-        "var_pct": 0,
-        "financeiro": 878360789.0,
-        "logo": null
-      },
-      {
-        "ticker": "ABEV3",
-        "nome": "Ambev",
-        "preco": 14.82,
-        "var_pct": -3.33,
-        "financeiro": 627754452.0,
-        "logo": "https://icons.brapi.dev/icons/ABEV3.svg"
-      },
-      {
         "ticker": "PETR4",
         "nome": "Petroleo Brasileiro Petrobras",
-        "preco": 40.57,
-        "var_pct": 1.2,
-        "financeiro": 557289805.0,
+        "preco": 40.69,
+        "var_pct": 1.5,
+        "financeiro": 3601870662.0,
         "logo": "https://icons.brapi.dev/icons/PETR4.svg"
-      },
-      {
-        "ticker": "AXIA3",
-        "nome": "Axia Energia",
-        "preco": 48.98,
-        "var_pct": -0.04,
-        "financeiro": 332246034.0,
-        "logo": "https://icons.brapi.dev/icons/AXIA3.svg"
       },
       {
         "ticker": "VALE3",
         "nome": "Vale",
-        "preco": 54.44,
-        "var_pct": -1.2,
-        "financeiro": 255018736.0,
+        "preco": 55.02,
+        "var_pct": -0.15,
+        "financeiro": 1641631740.0,
         "logo": "https://icons.brapi.dev/icons/VALE3.svg"
+      },
+      {
+        "ticker": "BBDC4",
+        "nome": "Bco Bradesco",
+        "preco": 14.2,
+        "var_pct": 0.71,
+        "financeiro": 1619075480.0,
+        "logo": "https://icons.brapi.dev/icons/BBDC4.svg"
+      },
+      {
+        "ticker": "RAIZ44",
+        "nome": "Raizen",
+        "preco": 16.3,
+        "var_pct": 0,
+        "financeiro": 1601496190.0,
+        "logo": null
+      },
+      {
+        "ticker": "AXIA3",
+        "nome": "Axia Energia",
+        "preco": 48.42,
+        "var_pct": -1.18,
+        "financeiro": 1336382316.0,
+        "logo": "https://icons.brapi.dev/icons/AXIA3.svg"
       }
     ]
   },
   "cripto": [
     {
       "nome": "Bitcoin",
-      "valor": 255444,
-      "var_pct": -1.08
+      "valor": 258740,
+      "var_pct": -0.38
     },
     {
       "nome": "Ethereum",
-      "valor": 8356.69,
-      "var_pct": 0.39
+      "valor": 8509.26,
+      "var_pct": 0.84
     },
     {
       "nome": "Solana",
-      "valor": 317.39,
-      "var_pct": -2.63
+      "valor": 325.55,
+      "var_pct": -0.64
     }
   ],
   "fatos_relevantes": [
@@ -612,73 +614,85 @@
   ],
   "manchetes": [
     {
-      "titulo": "Raízen: novas ações caem até 27% na estreia, enquanto RAIZ55 sobe após recuperação",
-      "link": "https://www.infomoney.com.br/mercados/raizen-novas-acoes-caem-ate-27-na-estreia-enquanto-raiz55-sobe-apos-recuperacao/",
-      "fonte": "InfoMoney",
-      "quando": "2026-12-18T12:16-03:00"
+      "titulo": "Dividendos venceram as ações em 2026, mas o jogo pode mudar no próximo ano, segundo o Goldman Sachs",
+      "link": "https://www.seudinheiro.com/2026/bolsa-dolar/dividendos-venceram-as-acoes-em-2026-mas-o-jogo-pode-mudar-no-proximo-ano-segundo-o-goldman-sachs/",
+      "fonte": "Seu Dinheiro",
+      "quando": "2026-12-18T18:39-03:00"
     },
     {
-      "titulo": "Startups: Empresas de IA brasileiras batem recorde de captação em 2026",
-      "link": "https://www.infomoney.com.br/mercados/startups-empresas-de-ia-brasileiras-batem-recorde-de-captacao-em-2026/",
+      "titulo": "Obra perdida há mais de 160 anos foi vendida por R$ 145, mas valia R$ 145 mil",
+      "link": "https://www.infomoney.com.br/mercados/obra-perdida-vendida-brecho-valia-145-mil/",
       "fonte": "InfoMoney",
-      "quando": "2026-12-18T11:56-03:00"
+      "quando": "2026-12-18T18:30-03:00"
+    },
+    {
+      "titulo": "Raízen: novas ações caem até 34% na estreia, enquanto RAIZ55 salta após recuperação",
+      "link": "https://www.infomoney.com.br/mercados/raizen-novas-acoes-caem-ate-27-na-estreia-enquanto-raiz55-sobe-apos-recuperacao/",
+      "fonte": "InfoMoney",
+      "quando": "2026-12-18T18:29-03:00"
+    },
+    {
+      "titulo": "MRV (MRVE3): venda de ativos avança, mas ritmo lento e perdas preocupam; ação cai 7%",
+      "link": "https://www.infomoney.com.br/mercados/mrv-mrve3-venda-de-ativos-avanca-mas-ritmo-lento-e-perdas-preocupam-acao-cai/",
+      "fonte": "InfoMoney",
+      "quando": "2026-12-18T18:26-03:00"
+    },
+    {
+      "titulo": "Dividendos na Europa: Santander lidera, enquanto Volkswagen cai; saiba o que esperar de 2027",
+      "link": "https://www.moneytimes.com.br/dividendos-na-europa-santander-lidera-altas-enquanto-volkswagen-esta-entre-as-maiores-quedas-veja-o-que-esperar-de-2027-lils/",
+      "fonte": "Money Times",
+      "quando": "2026-12-18T18:09-03:00"
+    },
+    {
+      "titulo": "Brent volta aos US$ 90 o barril e avança 6% na semana com tensões no Oriente Médio",
+      "link": "https://www.moneytimes.com.br/petroleo-fecha-misto-mas-brent-avanca-6-na-semana-com-fluxos-do-oriente-medio-ameacados-davs/",
+      "fonte": "Money Times",
+      "quando": "2026-12-18T17:56-03:00"
+    },
+    {
+      "titulo": "Dólar fecha em queda de 0,31%; saiba o que mexeu com o câmbio hoje",
+      "link": "https://www.moneytimes.com.br/dolar-ignora-preocupacoes-fiscais-e-fecha-em-queda-de-031-a-r-56603-davs/",
+      "fonte": "Money Times",
+      "quando": "2026-12-18T17:54-03:00"
+    },
+    {
+      "titulo": "Dividendos em risco? Por que Safra perdeu encanto com Caixa Seguridade (CXSE3) e BB Seguridade (BBSE3)",
+      "link": "https://www.seudinheiro.com/2026/bolsa-dolar/dividendos-em-risco-por-que-safra-perdeu-encanto-com-caixa-seguridade-cxse3-e-bb-seguridade-bbse3-rnda/",
+      "fonte": "Seu Dinheiro",
+      "quando": "2026-12-18T17:43-03:00"
+    },
+    {
+      "titulo": "Sparta quer recomprar cotas de quatro fundos: o que isso significa para o investidor?",
+      "link": "https://www.seudinheiro.com/2026/bolsa-dolar/sparta-quer-recomprar-cotas-de-quatro-fundos-o-que-isso-significa-para-o-investidor-mlim/",
+      "fonte": "Seu Dinheiro",
+      "quando": "2026-12-18T16:05-03:00"
+    },
+    {
+      "titulo": "Dívida Pública Federal pode alcançar até R$ 11,5 trilhões em 2027",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/divida-publica-federal-pode-alcancar-ate-r-115-trilhoes-em-2027",
+      "fonte": "Agência Brasil",
+      "quando": "2026-12-18T16:05-03:00"
+    },
+    {
+      "titulo": "Salário mínimo deve chegar a R$ 1.743 em 2027",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/salario-minimo-deve-chegar-r-1743-em-2027",
+      "fonte": "Agência Brasil",
+      "quando": "2026-12-18T12:43-03:00"
     },
     {
       "titulo": "Arrecadação federal bate recorde de R$ 253,9 bilhões em novembro",
       "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/arrecadacao-federal-bate-recorde-de-r-2539-bilhoes-em-novembro",
       "fonte": "Agência Brasil",
       "quando": "2026-12-18T11:52-03:00"
-    },
-    {
-      "titulo": "Cautela com fiscal no Brasil e também no exterior: o que faz Ibovespa registrar queda",
-      "link": "https://www.infomoney.com.br/mercados/cautela-com-fiscal-no-brasil-e-tambem-no-exterior-o-que-faz-ibovespa-registrar-queda/",
-      "fonte": "InfoMoney",
-      "quando": "2026-12-18T11:48-03:00"
-    },
-    {
-      "titulo": "Wall Street tem tom misto em dia de ‘triple witching’; Nasdaq cai sob pressão de Micron",
-      "link": "https://www.moneytimes.com.br/wall-street-abertura-18-12-26-lils/",
-      "fonte": "Money Times",
-      "quando": "2026-12-18T11:41-03:00"
-    },
-    {
-      "titulo": "Contas externas têm déficit de US$ 4,4 bilhões em novembro",
-      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/contas-externas-tem-deficit-de-us-44-bilhoes-em-novembro",
-      "fonte": "Agência Brasil",
-      "quando": "2026-12-18T10:27-03:00"
-    },
-    {
-      "titulo": "Ibovespa cai com Orçamento de 2027 em foco; 5 coisas para saber antes de investir hoje (18)",
-      "link": "https://www.moneytimes.com.br/ibovespa-5-coisas-18-12-26-lils/",
-      "fonte": "Money Times",
-      "quando": "2026-12-18T10:15-03:00"
-    },
-    {
-      "titulo": "Day trade: Compre Direcional (DIRR3) e venda Usiminas (USIM5) para ganhar até 1,5% hoje (18), segundo a Ágora",
-      "link": "https://www.moneytimes.com.br/day-trade-compre-direcional-dirr3-e-venda-usiminas-usim5-para-ganhar-ate-15-hoje-18-segundo-a-agora-lils/",
-      "fonte": "Money Times",
-      "quando": "2026-12-18T09:37-03:00"
-    },
-    {
-      "titulo": "Empresas têm até esta sexta para pagar segunda parcela do 13º",
-      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/empresas-tem-ate-esta-sexta-para-pagar-segunda-parcela-do-13o",
-      "fonte": "Agência Brasil",
-      "quando": "2026-12-18T07:02-03:00"
-    },
-    {
-      "titulo": "Quanto o novo imposto sobre CRIs pode tirar dos dividendos dos FIIs de papel",
-      "link": "https://www.seudinheiro.com/2026/bolsa-dolar/nova-tributacao-dos-cris-ameaca-os-dividendos-dos-fiis-de-papel-analista-faz-as-contas-igdl/",
-      "fonte": "Seu Dinheiro",
-      "quando": "2026-12-17T14:46-03:00"
-    },
-    {
-      "titulo": "Dólar perto de R$ 6? Remessas de lucros perdem força, mas outros fatores ainda podem pressionar o câmbio no fim do ano",
-      "link": "https://www.seudinheiro.com/2026/bolsa-dolar/dolar-remessas-de-lucros-perdem-forca-mas-outros-fatores-ainda-podem-pressionar-o-cambio-no-fim-do-ano-lils/",
-      "fonte": "Seu Dinheiro",
-      "quando": "2026-12-17T06:15-03:00"
     }
   ],
   "oficiais": [
+    {
+      "titulo": "BC reforça regras de prevenção a fraudes em transações de pagamento",
+      "link": "https://www.bcb.gov.br//detalhenoticia/21369/nota",
+      "fonte": "Banco Central",
+      "quando": "2026-12-18T18:11-03:00"
+    },
     {
       "titulo": "BC divulga Estatísticas do Setor Externo à imprensa",
       "link": "https://www.bcb.gov.br//detalhenoticia/21367/nota",
@@ -690,17 +704,11 @@
       "link": "https://www.bcb.gov.br//detalhenoticia/21366/nota",
       "fonte": "Banco Central",
       "quando": "2026-12-17T18:19-03:00"
-    },
-    {
-      "titulo": "Banco Central decreta Liquidação Extrajudicial da BK Instituição de Pagamento S.A.",
-      "link": "https://www.bcb.gov.br//detalhenoticia/21364/nota",
-      "fonte": "Banco Central",
-      "quando": "2026-12-17T08:23-03:00"
     }
   ],
   "fiis_total": 320,
   "acoes_total": 337,
-  "fundamentos": 468,
+  "fundamentos": "em cache",
   "erros": [
     "Notícias CVM: 404 Client Error: Not Found for url: https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/RSS"
   ]
