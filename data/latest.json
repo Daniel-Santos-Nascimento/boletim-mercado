@@ -1,11 +1,11 @@
 {
-  "data_boletim": "2026-12-23",
-  "gerado_em": "2026-12-23T19:40-03:00",
+  "data_boletim": "2026-12-24",
+  "gerado_em": "2026-12-24T13:12-03:00",
   "exemplo": false,
   "juros": {
     "selic": {
       "valor": 13.75,
-      "data": "2026-12-23",
+      "data": "2026-12-24",
       "hist": [
         15.0,
         15.0,
@@ -69,7 +69,7 @@
     },
     "cdi": {
       "valor": 13.65,
-      "data": "2026-12-22",
+      "data": "2026-12-23",
       "hist": [
         14.9,
         14.9,
@@ -153,9 +153,9 @@
   },
   "cambio": {
     "dolar": {
-      "valor": 5.6568,
-      "data": "2026-12-23",
-      "var_pct": -0.12,
+      "valor": 5.6779,
+      "data": "2026-12-24",
+      "var_pct": 0.37,
       "hist": [
         5.5146,
         5.584,
@@ -188,13 +188,14 @@
         5.6807,
         5.6759,
         5.6635,
-        5.6568
+        5.6568,
+        5.6779
       ]
     },
     "euro": {
-      "valor": 6.0358,
-      "data": "2026-12-23",
-      "var_pct": -0.44,
+      "valor": 6.0765,
+      "data": "2026-12-24",
+      "var_pct": 0.67,
       "hist": [
         6.1741,
         6.2317,
@@ -227,7 +228,8 @@
         6.0664,
         6.0795,
         6.0622,
-        6.0358
+        6.0358,
+        6.0765
       ]
     }
   },
@@ -237,7 +239,6 @@
       "var_pct": 0.63,
       "data": "2026-12-23",
       "hist": [
-        164796.05,
         164089.81,
         166684.61,
         176799.84,
@@ -259,7 +260,7 @@
         165061.41,
         167388.4,
         165944.87,
-        166987.4375
+        166987.43
       ]
     },
     "ifix": {
@@ -267,7 +268,6 @@
       "var_pct": 1.85,
       "data": "2026-12-23",
       "hist": [
-        3440.08,
         3467.64,
         3541.11,
         3578.98,
@@ -288,7 +288,8 @@
         3425.42,
         3468.77,
         3548.22,
-        3561.16
+        3561.16,
+        3626.87
       ]
     }
   },
@@ -346,7 +347,7 @@
         "nome": "Azevedo e Travassos",
         "preco": 17.22,
         "var_pct": 18.68,
-        "financeiro": 93568314.0,
+        "financeiro": 94198566.0,
         "logo": "https://icons.brapi.dev/icons/AZEV3.svg"
       },
       {
@@ -362,7 +363,7 @@
         "nome": "Bco Estado do Rio Grande do Sul",
         "preco": 12.09,
         "var_pct": 5.77,
-        "financeiro": 233433720.0,
+        "financeiro": 233436138.0,
         "logo": "https://icons.brapi.dev/icons/BRSR6.svg"
       },
       {
@@ -388,7 +389,7 @@
         "nome": "Empreendimentos Pague Menos",
         "preco": 2.4,
         "var_pct": -11.77,
-        "financeiro": 24956400.0,
+        "financeiro": 24972960.0,
         "logo": "https://icons.brapi.dev/icons/PGMN3.svg"
       },
       {
@@ -396,7 +397,7 @@
         "nome": "Wiz Co Participações e Corretagem de Seguros",
         "preco": 5.59,
         "var_pct": -11.55,
-        "financeiro": 4966715.0,
+        "financeiro": 4968951.0,
         "logo": "https://icons.brapi.dev/icons/WIZC3.svg"
       },
       {
@@ -404,7 +405,7 @@
         "nome": "Cea Modas",
         "preco": 7,
         "var_pct": -11.39,
-        "financeiro": 137316900,
+        "financeiro": 137337900,
         "logo": "https://icons.brapi.dev/icons/CEAB3.svg"
       },
       {
@@ -412,7 +413,7 @@
         "nome": "Cia Saneamento de Minas Gerais-copasa Mg",
         "preco": 57.66,
         "var_pct": -4.62,
-        "financeiro": 232364034.0,
+        "financeiro": 232611972.0,
         "logo": "https://icons.brapi.dev/icons/CSMG3.svg"
       },
       {
@@ -430,7 +431,7 @@
         "nome": "Petroleo Brasileiro Petrobras",
         "preco": 41.04,
         "var_pct": 0.59,
-        "financeiro": 2482727112.0,
+        "financeiro": 2483978832.0,
         "logo": "https://icons.brapi.dev/icons/PETR4.svg"
       },
       {
@@ -446,7 +447,7 @@
         "nome": "Bco Bradesco",
         "preco": 14.22,
         "var_pct": 1.14,
-        "financeiro": 714114180.0,
+        "financeiro": 714488166.0,
         "logo": "https://icons.brapi.dev/icons/BBDC4.svg"
       },
       {
@@ -454,7 +455,7 @@
         "nome": "Embraer",
         "preco": 115.47,
         "var_pct": 3.42,
-        "financeiro": 630535482.0,
+        "financeiro": 630685593.0,
         "logo": "https://icons.brapi.dev/icons/EMBJ3.svg"
       },
       {
@@ -462,7 +463,7 @@
         "nome": "Axia Energia",
         "preco": 49.85,
         "var_pct": 1.53,
-        "financeiro": 571495355.0,
+        "financeiro": 571510310.0,
         "logo": "https://icons.brapi.dev/icons/AXIA3.svg"
       }
     ]
@@ -470,18 +471,18 @@
   "cripto": [
     {
       "nome": "Bitcoin",
-      "valor": 266037,
-      "var_pct": -2.78
+      "valor": 280084,
+      "var_pct": 6.22
     },
     {
       "nome": "Ethereum",
-      "valor": 8610.23,
-      "var_pct": -1.89
+      "valor": 8930.56,
+      "var_pct": 5.46
     },
     {
       "nome": "Solana",
-      "valor": 333.47,
-      "var_pct": -3.83
+      "valor": 347.98,
+      "var_pct": 5.17
     }
   ],
   "fatos_relevantes": [
@@ -638,22 +639,58 @@
   ],
   "manchetes": [
     {
-      "titulo": "Wall Street fecha em alta e Nasdaq avança 1% com dado de inflação e queda do petróleo",
-      "link": "https://www.infomoney.com.br/mercados/wall-street-fecha-em-alta-e-nasdaq-avanca-1-com-dado-de-inflacao-e-queda-do-petroleo/",
+      "titulo": "Celina Leão: empresa para socorrer BRB será criada por decreto até fim de dezembro",
+      "link": "https://www.infomoney.com.br/mercados/celina-leao-empresa-para-socorrer-brb-sera-criada-por-decreto-ate-fim-de-dezembro/",
       "fonte": "InfoMoney",
-      "quando": "2026-12-23T18:52-03:00"
+      "quando": "2026-12-24T13:07-03:00"
     },
     {
-      "titulo": "PRIO (PRIO3) aprova recompra de até 74,3 milhões de ações e dividendos de R$ 1,15 bi",
-      "link": "https://www.infomoney.com.br/mercados/prio-prio3-aprova-recompra-de-ate-743-milhoes-de-acoes-e-dividendos-de-r-115-bi/",
+      "titulo": "Bolsas norte-americanas sobem após extensão da trégua comercial entre EUA e China",
+      "link": "https://www.infomoney.com.br/mercados/bolsas-norte-americanas-sobem-apos-extensao-da-tregua-comercial-entre-eua-e-china/",
       "fonte": "InfoMoney",
-      "quando": "2026-12-23T18:46-03:00"
+      "quando": "2026-12-24T13:04-03:00"
     },
     {
-      "titulo": "Copasa: revisão divide avaliações, com riscos e surpresas positivas; ação cai 4,39%",
-      "link": "https://www.infomoney.com.br/mercados/copasa-revisao-divide-avaliacoes-com-riscos-e-surpresas-positivas-acoes-caem/",
+      "titulo": "PRIO anuncia R$ 1,15 bilhão em dividendos e bancos veem retorno de até 20% em 2027",
+      "link": "https://www.infomoney.com.br/mercados/prio-anuncia-r-115-bilhao-em-dividendos-e-bancos-veem-retorno-de-ate-20-em-2027/",
       "fonte": "InfoMoney",
-      "quando": "2026-12-23T18:34-03:00"
+      "quando": "2026-12-24T13:00-03:00"
+    },
+    {
+      "titulo": "Decreto que fixa salário mínimo em R$ 1.743 é publicado",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/decreto-que-fixa-salario-minimo-em-r-1743-e-publicado",
+      "fonte": "Agência Brasil",
+      "quando": "2026-12-24T12:06-03:00"
+    },
+    {
+      "titulo": "Europa: bolsas fecham em alta com bancos e tech em sessão de baixa liquidez na véspera de Natal",
+      "link": "https://www.moneytimes.com.br/europa-bolsas-fecham-em-alta-com-bancos-e-tech-em-sessao-de-baixa-liquidez-na-vespera-de-natal/",
+      "fonte": "Money Times",
+      "quando": "2026-12-24T11:04-03:00"
+    },
+    {
+      "titulo": "Bolsas da Ásia fecham em alta com expectativa de veto de Trump a projeto de chips",
+      "link": "https://www.moneytimes.com.br/bolsas-da-asia-fecham-em-alta-com-expectativa-de-veto-de-trump-a-projeto-de-chips/",
+      "fonte": "Money Times",
+      "quando": "2026-12-24T08:55-03:00"
+    },
+    {
+      "titulo": "Petrobras foi a maior pagadora de dividendos de 2026, e distribuiu 5 vezes o valor da 2ª colocada; veja o ranking do Ibovespa",
+      "link": "https://www.seudinheiro.com/2026/bolsa-dolar/empresa-que-mais-pagou-dividendos-em-2026-distribuiu-cinco-vezes-o-valor-da-segunda-colocada-veja-o-ranking-do-ibovespa-mazv/",
+      "fonte": "Seu Dinheiro",
+      "quando": "2026-12-24T08:00-03:00"
+    },
+    {
+      "titulo": "Com bandeira tarifária verde, energia não terá custo extra em janeiro",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/com-bandeira-tarifaria-verde-energia-nao-tera-custo-extra-em-janeiro",
+      "fonte": "Agência Brasil",
+      "quando": "2026-12-23T21:56-03:00"
+    },
+    {
+      "titulo": "Dólar cai para R$ 5,64 após confirmação de equipe econômica",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-para-r-564-apos-confirmacao-de-equipe-economica",
+      "fonte": "Agência Brasil",
+      "quando": "2026-12-23T20:13-03:00"
     },
     {
       "titulo": "Petróleo cai 3% após Trump descartar ação militar imediata contra Irã",
@@ -662,46 +699,10 @@
       "quando": "2026-12-23T18:25-03:00"
     },
     {
-      "titulo": "Ibovespa sobe 0,6% com equipe de Trabuco e Wall Street positiva; dólar cai a R$ 5,64",
-      "link": "https://www.moneytimes.com.br/ibovespa-23-12-26-lils/",
-      "fonte": "Money Times",
-      "quando": "2026-12-23T18:22-03:00"
-    },
-    {
-      "titulo": "Receita apreende produtos com indícios de irregularidades no Rio",
-      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/receita-apreende-produtos-com-indicios-de-irregularidades-no-rio",
-      "fonte": "Agência Brasil",
-      "quando": "2026-12-23T18:06-03:00"
-    },
-    {
-      "titulo": "Wall Street ignora inflação acima do esperado e fecha em alta com Nvidia (NVDA)",
-      "link": "https://www.moneytimes.com.br/wall-23-12-26-lils/",
-      "fonte": "Money Times",
-      "quando": "2026-12-23T18:04-03:00"
-    },
-    {
-      "titulo": "Trabuco anuncia equipe econômica do Ministério da Fazenda",
-      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/trabuco-anuncia-equipe-economica-do-ministerio-da-fazenda",
-      "fonte": "Agência Brasil",
-      "quando": "2026-12-23T15:22-03:00"
-    },
-    {
-      "titulo": "MTE: 240 mil pessoas ainda não sacaram o abono salarial de 2026",
-      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mte-240-mil-pessoas-ainda-nao-sacaram-o-abono-salarial-de-2026",
-      "fonte": "Agência Brasil",
-      "quando": "2026-12-23T11:40-03:00"
-    },
-    {
       "titulo": "Fundo imobiliário troca Carrefour e GPA por Assaí, Decathlon e Cobasi: o que está por trás da dança das cadeiras?",
       "link": "https://www.seudinheiro.com/2026/bolsa-dolar/fundo-imobiliario-troca-carrefour-e-gpa-por-assai-decathlon-e-cobasi-o-que-esta-por-tras-da-danca-das-cadeiras-igdl/",
       "fonte": "Seu Dinheiro",
       "quando": "2026-12-23T10:18-03:00"
-    },
-    {
-      "titulo": "R$ 1,08 bilhão em imóveis, governo como locatário e mais: veja o que movimenta os fundos imobiliários nesta terça-feira (22)",
-      "link": "https://www.seudinheiro.com/2026/bolsa-dolar/r-108-bilhao-em-imoveis-governo-como-locatario-e-mais-veja-o-que-movimenta-os-fundos-imobiliarios-nesta-terca-feira-22-igdl/",
-      "fonte": "Seu Dinheiro",
-      "quando": "2026-12-22T11:38-03:00"
     }
   ],
   "oficiais": [
@@ -724,9 +725,9 @@
       "quando": "2026-12-18T18:11-03:00"
     }
   ],
-  "fiis_total": 322,
-  "acoes_total": 339,
-  "fundamentos": "em cache",
+  "fiis_total": 320,
+  "acoes_total": 338,
+  "fundamentos": 469,
   "erros": [
     "Notícias CVM: 404 Client Error: Not Found for url: https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/RSS"
   ]
