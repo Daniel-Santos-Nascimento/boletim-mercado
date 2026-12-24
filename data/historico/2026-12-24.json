@@ -1,6 +1,6 @@
 {
   "data_boletim": "2026-12-24",
-  "gerado_em": "2026-12-24T13:12-03:00",
+  "gerado_em": "2026-12-24T19:35-03:00",
   "exemplo": false,
   "juros": {
     "selic": {
@@ -471,18 +471,18 @@
   "cripto": [
     {
       "nome": "Bitcoin",
-      "valor": 280084,
-      "var_pct": 6.22
+      "valor": 278245,
+      "var_pct": 4.6
     },
     {
       "nome": "Ethereum",
-      "valor": 8930.56,
-      "var_pct": 5.46
+      "valor": 8827.43,
+      "var_pct": 2.49
     },
     {
       "nome": "Solana",
-      "valor": 347.98,
-      "var_pct": 5.17
+      "valor": 345.57,
+      "var_pct": 3.61
     }
   ],
   "fatos_relevantes": [
@@ -639,28 +639,28 @@
   ],
   "manchetes": [
     {
-      "titulo": "Celina Leão: empresa para socorrer BRB será criada por decreto até fim de dezembro",
-      "link": "https://www.infomoney.com.br/mercados/celina-leao-empresa-para-socorrer-brb-sera-criada-por-decreto-ate-fim-de-dezembro/",
-      "fonte": "InfoMoney",
-      "quando": "2026-12-24T13:07-03:00"
-    },
-    {
-      "titulo": "Bolsas norte-americanas sobem após extensão da trégua comercial entre EUA e China",
-      "link": "https://www.infomoney.com.br/mercados/bolsas-norte-americanas-sobem-apos-extensao-da-tregua-comercial-entre-eua-e-china/",
-      "fonte": "InfoMoney",
-      "quando": "2026-12-24T13:04-03:00"
-    },
-    {
-      "titulo": "PRIO anuncia R$ 1,15 bilhão em dividendos e bancos veem retorno de até 20% em 2027",
-      "link": "https://www.infomoney.com.br/mercados/prio-anuncia-r-115-bilhao-em-dividendos-e-bancos-veem-retorno-de-ate-20-em-2027/",
-      "fonte": "InfoMoney",
-      "quando": "2026-12-24T13:00-03:00"
-    },
-    {
-      "titulo": "Decreto que fixa salário mínimo em R$ 1.743 é publicado",
-      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/decreto-que-fixa-salario-minimo-em-r-1743-e-publicado",
+      "titulo": "Governo divulga datas de pagamento do Bolsa Família 2027; confira",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-divulga-datas-de-pagamento-do-bolsa-familia-2027-veja-datas",
       "fonte": "Agência Brasil",
-      "quando": "2026-12-24T12:06-03:00"
+      "quando": "2026-12-24T17:38-03:00"
+    },
+    {
+      "titulo": "Plataforma P-79 atinge topo de produção diária de 180 mil barris",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/plataforma-p-79-atinge-topo-de-producao-180-mil-barris",
+      "fonte": "Agência Brasil",
+      "quando": "2026-12-24T17:17-03:00"
+    },
+    {
+      "titulo": "Treasuries: yields ficam mistos com expectativas de aperto monetário pelo Fed em 2027",
+      "link": "https://www.infomoney.com.br/mercados/treasuries-yields-ficam-mistos-com-expectativas-de-aperto-monetario-pelo-fed-em-2027/",
+      "fonte": "InfoMoney",
+      "quando": "2026-12-24T17:00-03:00"
+    },
+    {
+      "titulo": "Barcos da Previdência fazem mais de 58 mil atendimentos em 2026",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/barcos-da-previdencia-fazem-mais-de-58-mil-atendimentos-em-2026",
+      "fonte": "Agência Brasil",
+      "quando": "2026-12-24T14:28-03:00"
     },
     {
       "titulo": "Europa: bolsas fecham em alta com bancos e tech em sessão de baixa liquidez na véspera de Natal",
@@ -679,18 +679,6 @@
       "link": "https://www.seudinheiro.com/2026/bolsa-dolar/empresa-que-mais-pagou-dividendos-em-2026-distribuiu-cinco-vezes-o-valor-da-segunda-colocada-veja-o-ranking-do-ibovespa-mazv/",
       "fonte": "Seu Dinheiro",
       "quando": "2026-12-24T08:00-03:00"
-    },
-    {
-      "titulo": "Com bandeira tarifária verde, energia não terá custo extra em janeiro",
-      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/com-bandeira-tarifaria-verde-energia-nao-tera-custo-extra-em-janeiro",
-      "fonte": "Agência Brasil",
-      "quando": "2026-12-23T21:56-03:00"
-    },
-    {
-      "titulo": "Dólar cai para R$ 5,64 após confirmação de equipe econômica",
-      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-para-r-564-apos-confirmacao-de-equipe-economica",
-      "fonte": "Agência Brasil",
-      "quando": "2026-12-23T20:13-03:00"
     },
     {
       "titulo": "Petróleo cai 3% após Trump descartar ação militar imediata contra Irã",
@@ -727,7 +715,7 @@
   ],
   "fiis_total": 320,
   "acoes_total": 338,
-  "fundamentos": 469,
+  "fundamentos": "em cache",
   "erros": [
     "Notícias CVM: 404 Client Error: Not Found for url: https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/RSS"
   ]
