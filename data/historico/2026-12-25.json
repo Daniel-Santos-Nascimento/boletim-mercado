@@ -1,0 +1,717 @@
+{
+  "data_boletim": "2026-12-25",
+  "gerado_em": "2026-12-25T13:20-03:00",
+  "exemplo": false,
+  "juros": {
+    "selic": {
+      "valor": 13.75,
+      "data": "2026-12-25",
+      "hist": [
+        15.0,
+        15.0,
+        15.0,
+        15.0,
+        15.0,
+        15.0,
+        15.0,
+        15.0,
+        15.0,
+        15.0,
+        15.0,
+        15.0,
+        14.75,
+        14.75,
+        14.75,
+        14.75,
+        14.75,
+        14.75,
+        14.5,
+        14.5,
+        14.5,
+        14.5,
+        14.5,
+        14.5,
+        14.5,
+        14.25,
+        14.25,
+        14.25,
+        14.25,
+        14.25,
+        14.25,
+        14.25,
+        14.0,
+        14.0,
+        14.0,
+        14.0,
+        14.0,
+        14.0,
+        13.75,
+        13.75,
+        13.75,
+        13.75,
+        13.75,
+        13.75,
+        13.75,
+        13.75,
+        13.75,
+        13.75,
+        13.75,
+        13.75,
+        13.75,
+        13.75,
+        13.75,
+        13.75,
+        13.75,
+        13.75,
+        13.75
+      ]
+    },
+    "cdi": {
+      "valor": 13.65,
+      "data": "2026-12-23",
+      "hist": [
+        14.9,
+        14.9,
+        14.9,
+        14.9,
+        14.9,
+        14.9,
+        14.9,
+        14.9,
+        14.65,
+        14.65,
+        14.65,
+        14.65,
+        14.4,
+        14.4,
+        14.4,
+        14.4,
+        14.4,
+        14.15,
+        14.15,
+        14.15,
+        14.15,
+        14.15,
+        13.9,
+        13.9,
+        13.9,
+        13.9,
+        13.65,
+        13.65,
+        13.65,
+        13.65,
+        13.65,
+        13.65,
+        13.65,
+        13.65,
+        13.65,
+        13.65
+      ]
+    },
+    "poupanca": {
+      "valor": 0.6714,
+      "data": "2026-12-01"
+    }
+  },
+  "inflacao": {
+    "ipca_mes": {
+      "valor": 0.36,
+      "data": "2026-11-01"
+    },
+    "ipca_12m": {
+      "valor": 4.82,
+      "data": "2026-11-01",
+      "hist": [
+        4.87,
+        4.83,
+        4.56,
+        5.06,
+        5.48,
+        5.53,
+        5.32,
+        5.35,
+        5.23,
+        5.13,
+        5.17,
+        4.68,
+        4.46,
+        4.26,
+        4.44,
+        3.81,
+        4.14,
+        4.39,
+        4.72,
+        4.64,
+        4.44,
+        4.22,
+        4.58,
+        4.63,
+        4.82
+      ]
+    }
+  },
+  "cambio": {
+    "dolar": {
+      "valor": 5.6779,
+      "data": "2026-12-24",
+      "var_pct": 0.37,
+      "hist": [
+        5.584,
+        5.5606,
+        5.6143,
+        5.6518,
+        5.7324,
+        5.7851,
+        5.8102,
+        5.8889,
+        5.9708,
+        5.8573,
+        5.8825,
+        5.7446,
+        5.543,
+        5.5501,
+        5.5686,
+        5.5912,
+        5.6065,
+        5.6934,
+        5.6706,
+        5.7726,
+        5.6853,
+        5.7344,
+        5.7407,
+        5.7686,
+        5.7868,
+        5.7691,
+        5.7256,
+        5.6807,
+        5.6759,
+        5.6635,
+        5.6568,
+        5.6779
+      ]
+    },
+    "euro": {
+      "valor": 6.0765,
+      "data": "2026-12-24",
+      "var_pct": 0.67,
+      "hist": [
+        6.2317,
+        6.1706,
+        6.2133,
+        6.2334,
+        6.3102,
+        6.3659,
+        6.372,
+        6.4672,
+        6.5076,
+        6.426,
+        6.4413,
+        6.3041,
+        6.0646,
+        6.0391,
+        6.0553,
+        6.0698,
+        6.0696,
+        6.1728,
+        6.1617,
+        6.2783,
+        6.1867,
+        6.1834,
+        6.1919,
+        6.1961,
+        6.2208,
+        6.1643,
+        6.127,
+        6.0664,
+        6.0795,
+        6.0622,
+        6.0358,
+        6.0765
+      ]
+    }
+  },
+  "bolsa": {
+    "ibov": {
+      "valor": 166987.44,
+      "var_pct": 0.63,
+      "data": "2026-12-23",
+      "hist": [
+        166684.61,
+        176799.84,
+        176573.35,
+        178348.24,
+        174631.18,
+        172625.31,
+        170703.08,
+        170284.48,
+        168866.78,
+        167726.17,
+        168112.33,
+        165566.43,
+        165174.38,
+        163550.43,
+        162465.66,
+        163610,
+        165026.19,
+        165061.41,
+        167388.4,
+        165944.87,
+        166987.43
+      ]
+    },
+    "ifix": {
+      "valor": 3626.87,
+      "var_pct": 1.85,
+      "data": "2026-12-23",
+      "hist": [
+        3541.11,
+        3578.98,
+        3664.06,
+        3691.1,
+        3615.97,
+        3617.73,
+        3583.26,
+        3591.3,
+        3584.52,
+        3569.49,
+        3544.28,
+        3514.7,
+        3506.56,
+        3507.25,
+        3471.2,
+        3453.31,
+        3425.42,
+        3468.77,
+        3548.22,
+        3561.16,
+        3626.87
+      ]
+    }
+  },
+  "focus": {
+    "data": "2026-12-18",
+    "linhas": [
+      {
+        "indicador": "IPCA (%)",
+        "ano": "2026",
+        "mediana": 5.2028,
+        "semana_anterior": 5.2
+      },
+      {
+        "indicador": "IPCA (%)",
+        "ano": "2027",
+        "mediana": 5.3765,
+        "semana_anterior": 5.3188
+      },
+      {
+        "indicador": "Selic (% a.a.)",
+        "ano": "2027",
+        "mediana": 12.75,
+        "semana_anterior": 13.0
+      },
+      {
+        "indicador": "Dólar (R$)",
+        "ano": "2026",
+        "mediana": 5.68,
+        "semana_anterior": 5.6
+      },
+      {
+        "indicador": "Dólar (R$)",
+        "ano": "2027",
+        "mediana": 5.55,
+        "semana_anterior": 5.5022
+      },
+      {
+        "indicador": "PIB (%)",
+        "ano": "2026",
+        "mediana": 1.6949,
+        "semana_anterior": 1.6974
+      },
+      {
+        "indicador": "PIB (%)",
+        "ano": "2027",
+        "mediana": 0.6,
+        "semana_anterior": 0.7
+      }
+    ]
+  },
+  "destaques": {
+    "altas": [
+      {
+        "ticker": "AZEV3",
+        "nome": "Azevedo e Travassos",
+        "preco": 17.22,
+        "var_pct": 18.68,
+        "financeiro": 94198566.0,
+        "logo": "https://icons.brapi.dev/icons/AZEV3.svg"
+      },
+      {
+        "ticker": "JALL3",
+        "nome": "Jalles Machado",
+        "preco": 2.13,
+        "var_pct": 5.97,
+        "financeiro": 1614327.0,
+        "logo": "https://icons.brapi.dev/icons/JALL3.svg"
+      },
+      {
+        "ticker": "BRSR6",
+        "nome": "Bco Estado do Rio Grande do Sul",
+        "preco": 12.09,
+        "var_pct": 5.77,
+        "financeiro": 233436138.0,
+        "logo": "https://icons.brapi.dev/icons/BRSR6.svg"
+      },
+      {
+        "ticker": "CASH3",
+        "nome": "Méliuz",
+        "preco": 3.62,
+        "var_pct": 4.93,
+        "financeiro": 4711430.0,
+        "logo": "https://icons.brapi.dev/icons/CASH3.svg"
+      },
+      {
+        "ticker": "SIMH3",
+        "nome": "Simpar",
+        "preco": 5.69,
+        "var_pct": 4.4,
+        "financeiro": 21282876.0,
+        "logo": "https://icons.brapi.dev/icons/SIMH3.svg"
+      }
+    ],
+    "baixas": [
+      {
+        "ticker": "PGMN3",
+        "nome": "Empreendimentos Pague Menos",
+        "preco": 2.4,
+        "var_pct": -11.77,
+        "financeiro": 24972960.0,
+        "logo": "https://icons.brapi.dev/icons/PGMN3.svg"
+      },
+      {
+        "ticker": "WIZC3",
+        "nome": "Wiz Co Participações e Corretagem de Seguros",
+        "preco": 5.59,
+        "var_pct": -11.55,
+        "financeiro": 4968951.0,
+        "logo": "https://icons.brapi.dev/icons/WIZC3.svg"
+      },
+      {
+        "ticker": "CEAB3",
+        "nome": "Cea Modas",
+        "preco": 7,
+        "var_pct": -11.39,
+        "financeiro": 137337900,
+        "logo": "https://icons.brapi.dev/icons/CEAB3.svg"
+      },
+      {
+        "ticker": "CSMG3",
+        "nome": "Cia Saneamento de Minas Gerais-copasa Mg",
+        "preco": 57.66,
+        "var_pct": -4.62,
+        "financeiro": 232611972.0,
+        "logo": "https://icons.brapi.dev/icons/CSMG3.svg"
+      },
+      {
+        "ticker": "ALPA4",
+        "nome": "Alpargatas",
+        "preco": 9.79,
+        "var_pct": -4.39,
+        "financeiro": 37564230.0,
+        "logo": "https://icons.brapi.dev/icons/ALPA4.svg"
+      }
+    ],
+    "negociadas": [
+      {
+        "ticker": "PETR4",
+        "nome": "Petroleo Brasileiro Petrobras",
+        "preco": 41.04,
+        "var_pct": 0.59,
+        "financeiro": 2483978832.0,
+        "logo": "https://icons.brapi.dev/icons/PETR4.svg"
+      },
+      {
+        "ticker": "VBBR3",
+        "nome": "Vibra Energia",
+        "preco": 32.1,
+        "var_pct": 0,
+        "financeiro": 906638820.0,
+        "logo": "https://icons.brapi.dev/icons/VBBR3.svg"
+      },
+      {
+        "ticker": "BBDC4",
+        "nome": "Bco Bradesco",
+        "preco": 14.22,
+        "var_pct": 1.14,
+        "financeiro": 714488166.0,
+        "logo": "https://icons.brapi.dev/icons/BBDC4.svg"
+      },
+      {
+        "ticker": "EMBJ3",
+        "nome": "Embraer",
+        "preco": 115.47,
+        "var_pct": 3.42,
+        "financeiro": 630685593.0,
+        "logo": "https://icons.brapi.dev/icons/EMBJ3.svg"
+      },
+      {
+        "ticker": "AXIA3",
+        "nome": "Axia Energia",
+        "preco": 49.85,
+        "var_pct": 1.53,
+        "financeiro": 571510310.0,
+        "logo": "https://icons.brapi.dev/icons/AXIA3.svg"
+      }
+    ]
+  },
+  "cripto": [
+    {
+      "nome": "Bitcoin",
+      "valor": 279210,
+      "var_pct": -0.88
+    },
+    {
+      "nome": "Ethereum",
+      "valor": 8902.65,
+      "var_pct": -0.69
+    },
+    {
+      "nome": "Solana",
+      "valor": 344.69,
+      "var_pct": -1.3
+    }
+  ],
+  "fatos_relevantes": [
+    {
+      "empresa": "Unipar Carbocloro S.A.",
+      "assunto": "Aditamento e Consolidação do Acordo de Acionistas",
+      "data": "2026-12-18",
+      "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1602669&numSequencia=1127375&numVersao=1"
+    },
+    {
+      "empresa": "Raízen S.A.",
+      "assunto": "Implementação do Plano de Recuperação Extrajudicial",
+      "data": "2026-12-18",
+      "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1602389&numSequencia=1127095&numVersao=1"
+    },
+    {
+      "empresa": "Osx Brasil S.A. - Em Recuperação Judicial",
+      "assunto": "Cancelamento de listagem na b3",
+      "data": "2026-12-18",
+      "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1602395&numSequencia=1127101&numVersao=1"
+    },
+    {
+      "empresa": "Movida Participações S.A.",
+      "assunto": "JCP e Aumento de Capital",
+      "data": "2026-12-18",
+      "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1602782&numSequencia=1127488&numVersao=1"
+    },
+    {
+      "empresa": "Motiva Infraestrutura De Mobilidade S.A.",
+      "assunto": "Termo Aditivo ViaRio",
+      "data": "2026-12-18",
+      "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1602795&numSequencia=1127501&numVersao=1"
+    },
+    {
+      "empresa": "Iguá Sergipe S.A.",
+      "assunto": "Iguá Sergipe realiza o pagamento da 3ª parcela de outorga fixa",
+      "data": "2026-12-18",
+      "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1602825&numSequencia=1127531&numVersao=1"
+    },
+    {
+      "empresa": "Grupo Multilaser S.A.",
+      "assunto": "Alteração na Diretoria",
+      "data": "2026-12-18",
+      "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1602789&numSequencia=1127495&numVersao=1"
+    },
+    {
+      "empresa": "Grupo Casas Bahia S.A. - Em Recuperação Judicial",
+      "assunto": "Alteração da composição de sua Diretoria Estatutária, Conselho de Administração e Comitê de Auditoria, Riscos e Compliance",
+      "data": "2026-12-18",
+      "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1602663&numSequencia=1127369&numVersao=1"
+    },
+    {
+      "empresa": "Fleury Sa",
+      "assunto": "Renúncia de Membro do Conselho de Administração",
+      "data": "2026-12-18",
+      "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1602792&numSequencia=1127498&numVersao=1"
+    },
+    {
+      "empresa": "Construtora Tenda S/A",
+      "assunto": "Operação de venda de carteira pró-soluto, a ser realizada no âmbito de operação de securitização de certificados de recebíveis imobiliários em série única, por meio de sua 653ª emissão",
+      "data": "2026-12-18",
+      "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1602797&numSequencia=1127503&numVersao=1"
+    },
+    {
+      "empresa": "Concessionária Viario S.A.",
+      "assunto": "TAM",
+      "data": "2026-12-18",
+      "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1602824&numSequencia=1127530&numVersao=1"
+    },
+    {
+      "empresa": "Braskem S.A.",
+      "assunto": "Braskem comunica sobre decisão proferida no âmbito da Recuperação Extrajudicial",
+      "data": "2026-12-18",
+      "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1602402&numSequencia=1127108&numVersao=1"
+    },
+    {
+      "empresa": "Bradsaúde S.A.",
+      "assunto": "Nova composição do Conselho de Administração",
+      "data": "2026-12-18",
+      "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1602791&numSequencia=1127497&numVersao=1"
+    },
+    {
+      "empresa": "Bradespar S/A",
+      "assunto": "Alterações na composição do Conselho de Administração da Bradespar",
+      "data": "2026-12-18",
+      "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1602644&numSequencia=1127350&numVersao=1"
+    },
+    {
+      "empresa": "Bradesco Leasing S.A. - Arrendamento Mercantil",
+      "assunto": "ALTERAÇÕES NA COMPOSIÇÃO DO CONSELHO DE ADMINISTRAÇÃO",
+      "data": "2026-12-18",
+      "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1602655&numSequencia=1127361&numVersao=1"
+    },
+    {
+      "empresa": "Bb Seguridade Participações S.A.",
+      "assunto": "Lucro ou Prejuízo e Atribuição de Proventos em Dinheiro",
+      "data": "2026-12-18",
+      "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1602636&numSequencia=1127342&numVersao=1"
+    },
+    {
+      "empresa": "Banco Bradesco S.A.",
+      "assunto": "ALTERAÇÕES NA COMPOSIÇÃO DO CONSELHO DE ADMINISTRAÇÃO DO BRADESCO",
+      "data": "2026-12-18",
+      "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1602626&numSequencia=1127332&numVersao=1"
+    },
+    {
+      "empresa": "Turbi Compartilhamento De Veículos S.A.",
+      "assunto": "AGE de 17.12.26 - Aprovação 15ª Emissão de Debêntures Conversíveis e Bônus de Subscrição",
+      "data": "2026-12-17",
+      "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1602106&numSequencia=1126812&numVersao=1"
+    },
+    {
+      "empresa": "Suzano S.A.",
+      "assunto": "Estimativas de Capex para 2026/2027",
+      "data": "2026-12-17",
+      "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1602112&numSequencia=1126818&numVersao=1"
+    },
+    {
+      "empresa": "Sequoia Logística E Transportes S.A.",
+      "assunto": "Transação tributária junto à Procuradoria Geral do Estado do Ceará (PGE/CE)",
+      "data": "2026-12-17",
+      "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1602245&numSequencia=1126951&numVersao=1"
+    },
+    {
+      "empresa": "Saneamento De Goias Sa",
+      "assunto": "Planejamento Estratégico 2027-2031",
+      "data": "2026-12-17",
+      "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1601902&numSequencia=1126608&numVersao=1"
+    },
+    {
+      "empresa": "Raízen S.A.",
+      "assunto": "Divulgação do Cleansing Material",
+      "data": "2026-12-17",
+      "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1602247&numSequencia=1126953&numVersao=1"
+    },
+    {
+      "empresa": "Profarma Distrib Prod Farmaceuticos S.A.",
+      "assunto": "Alterações na Diretoria Estatutária||Política de Destinação de Resultados e Distribuição de Proventos",
+      "data": "2026-12-17",
+      "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1602236&numSequencia=1126942&numVersao=1"
+    },
+    {
+      "empresa": "Melnick Desenvolvimento Imobiliário S.A.",
+      "assunto": "Aprovação da data de pagamento aos acionistas dos dividendos complementares da AGOE de abril/2026.",
+      "data": "2026-12-17",
+      "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1602089&numSequencia=1126795&numVersao=1"
+    },
+    {
+      "empresa": "Marcopolo Sa",
+      "assunto": "Dividendos",
+      "data": "2026-12-17",
+      "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1602054&numSequencia=1126760&numVersao=1"
+    }
+  ],
+  "manchetes": [
+    {
+      "titulo": "Day trade: dominar a técnica basta? O que levou 200 traders ao Código Mental",
+      "link": "https://www.infomoney.com.br/mercados/day-trade-mentalidade-traders-nelson-lee-imersao-codigo-mental/",
+      "fonte": "InfoMoney",
+      "quando": "2026-12-25T12:50-03:00"
+    },
+    {
+      "titulo": "Ações caem no Japão e na China no pregão de Natal",
+      "link": "https://www.moneytimes.com.br/acoes-caem-no-japao-e-na-china-no-pregao-de-natal-lmrs/",
+      "fonte": "Money Times",
+      "quando": "2026-12-25T11:31-03:00"
+    },
+    {
+      "titulo": "Expert Trader XP 2027 vem aí: relembre 10 momentos marcantes da primeira edição",
+      "link": "https://www.infomoney.com.br/mercados/expert-trader-xp-2027-destaques-edicao-2026/",
+      "fonte": "InfoMoney",
+      "quando": "2026-12-25T11:00-03:00"
+    },
+    {
+      "titulo": "Saiba regras para trocar e devolver compras de Natal em lojas",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/saiba-regras-para-trocar-e-devolver-compras-de-natal-em-lojas",
+      "fonte": "Agência Brasil",
+      "quando": "2026-12-25T10:19-03:00"
+    },
+    {
+      "titulo": "Governo divulga datas de pagamento do Bolsa Família 2027; confira",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-divulga-datas-de-pagamento-do-bolsa-familia-2027-veja-datas",
+      "fonte": "Agência Brasil",
+      "quando": "2026-12-24T17:38-03:00"
+    },
+    {
+      "titulo": "Plataforma P-79 atinge topo de produção diária de 180 mil barris",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/plataforma-p-79-atinge-topo-de-producao-180-mil-barris",
+      "fonte": "Agência Brasil",
+      "quando": "2026-12-24T17:17-03:00"
+    },
+    {
+      "titulo": "Europa: bolsas fecham em alta com bancos e tech em sessão de baixa liquidez na véspera de Natal",
+      "link": "https://www.moneytimes.com.br/europa-bolsas-fecham-em-alta-com-bancos-e-tech-em-sessao-de-baixa-liquidez-na-vespera-de-natal/",
+      "fonte": "Money Times",
+      "quando": "2026-12-24T11:04-03:00"
+    },
+    {
+      "titulo": "Bolsas da Ásia fecham em alta com expectativa de veto de Trump a projeto de chips",
+      "link": "https://www.moneytimes.com.br/bolsas-da-asia-fecham-em-alta-com-expectativa-de-veto-de-trump-a-projeto-de-chips/",
+      "fonte": "Money Times",
+      "quando": "2026-12-24T08:55-03:00"
+    },
+    {
+      "titulo": "Petrobras foi a maior pagadora de dividendos de 2026, e distribuiu 5 vezes o valor da 2ª colocada; veja o ranking do Ibovespa",
+      "link": "https://www.seudinheiro.com/2026/bolsa-dolar/empresa-que-mais-pagou-dividendos-em-2026-distribuiu-cinco-vezes-o-valor-da-segunda-colocada-veja-o-ranking-do-ibovespa-mazv/",
+      "fonte": "Seu Dinheiro",
+      "quando": "2026-12-24T08:00-03:00"
+    }
+  ],
+  "oficiais": [
+    {
+      "titulo": "BC comunica ocorrência em instituição",
+      "link": "https://www.bcb.gov.br//detalhenoticia/21372/nota",
+      "fonte": "Banco Central",
+      "quando": "2026-12-22T18:29-03:00"
+    },
+    {
+      "titulo": "BC e CVM atuarão em conjunto na supervisão de ativos tokenizados",
+      "link": "https://www.bcb.gov.br//detalhenoticia/21371/nota",
+      "fonte": "Banco Central",
+      "quando": "2026-12-22T17:47-03:00"
+    },
+    {
+      "titulo": "BC reforça regras de prevenção a fraudes em transações de pagamento",
+      "link": "https://www.bcb.gov.br//detalhenoticia/21369/nota",
+      "fonte": "Banco Central",
+      "quando": "2026-12-18T18:11-03:00"
+    }
+  ],
+  "fiis_total": 317,
+  "acoes_total": 338,
+  "fundamentos": 469,
+  "erros": [
+    "Notícias CVM: 404 Client Error: Not Found for url: https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/RSS"
+  ]
+}

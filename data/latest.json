@@ -1,13 +1,12 @@
 {
-  "data_boletim": "2026-12-24",
-  "gerado_em": "2026-12-24T19:35-03:00",
+  "data_boletim": "2026-12-25",
+  "gerado_em": "2026-12-25T13:20-03:00",
   "exemplo": false,
   "juros": {
     "selic": {
       "valor": 13.75,
-      "data": "2026-12-24",
+      "data": "2026-12-25",
       "hist": [
-        15.0,
         15.0,
         15.0,
         15.0,
@@ -157,7 +156,6 @@
       "data": "2026-12-24",
       "var_pct": 0.37,
       "hist": [
-        5.5146,
         5.584,
         5.5606,
         5.6143,
@@ -197,7 +195,6 @@
       "data": "2026-12-24",
       "var_pct": 0.67,
       "hist": [
-        6.1741,
         6.2317,
         6.1706,
         6.2133,
@@ -239,7 +236,6 @@
       "var_pct": 0.63,
       "data": "2026-12-23",
       "hist": [
-        164089.81,
         166684.61,
         176799.84,
         176573.35,
@@ -268,7 +264,6 @@
       "var_pct": 1.85,
       "data": "2026-12-23",
       "hist": [
-        3467.64,
         3541.11,
         3578.98,
         3664.06,
@@ -471,18 +466,18 @@
   "cripto": [
     {
       "nome": "Bitcoin",
-      "valor": 278245,
-      "var_pct": 4.6
+      "valor": 279210,
+      "var_pct": -0.88
     },
     {
       "nome": "Ethereum",
-      "valor": 8827.43,
-      "var_pct": 2.49
+      "valor": 8902.65,
+      "var_pct": -0.69
     },
     {
       "nome": "Solana",
-      "valor": 345.57,
-      "var_pct": 3.61
+      "valor": 344.69,
+      "var_pct": -1.3
     }
   ],
   "fatos_relevantes": [
@@ -639,6 +634,30 @@
   ],
   "manchetes": [
     {
+      "titulo": "Day trade: dominar a técnica basta? O que levou 200 traders ao Código Mental",
+      "link": "https://www.infomoney.com.br/mercados/day-trade-mentalidade-traders-nelson-lee-imersao-codigo-mental/",
+      "fonte": "InfoMoney",
+      "quando": "2026-12-25T12:50-03:00"
+    },
+    {
+      "titulo": "Ações caem no Japão e na China no pregão de Natal",
+      "link": "https://www.moneytimes.com.br/acoes-caem-no-japao-e-na-china-no-pregao-de-natal-lmrs/",
+      "fonte": "Money Times",
+      "quando": "2026-12-25T11:31-03:00"
+    },
+    {
+      "titulo": "Expert Trader XP 2027 vem aí: relembre 10 momentos marcantes da primeira edição",
+      "link": "https://www.infomoney.com.br/mercados/expert-trader-xp-2027-destaques-edicao-2026/",
+      "fonte": "InfoMoney",
+      "quando": "2026-12-25T11:00-03:00"
+    },
+    {
+      "titulo": "Saiba regras para trocar e devolver compras de Natal em lojas",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/saiba-regras-para-trocar-e-devolver-compras-de-natal-em-lojas",
+      "fonte": "Agência Brasil",
+      "quando": "2026-12-25T10:19-03:00"
+    },
+    {
       "titulo": "Governo divulga datas de pagamento do Bolsa Família 2027; confira",
       "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-divulga-datas-de-pagamento-do-bolsa-familia-2027-veja-datas",
       "fonte": "Agência Brasil",
@@ -649,18 +668,6 @@
       "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/plataforma-p-79-atinge-topo-de-producao-180-mil-barris",
       "fonte": "Agência Brasil",
       "quando": "2026-12-24T17:17-03:00"
-    },
-    {
-      "titulo": "Treasuries: yields ficam mistos com expectativas de aperto monetário pelo Fed em 2027",
-      "link": "https://www.infomoney.com.br/mercados/treasuries-yields-ficam-mistos-com-expectativas-de-aperto-monetario-pelo-fed-em-2027/",
-      "fonte": "InfoMoney",
-      "quando": "2026-12-24T17:00-03:00"
-    },
-    {
-      "titulo": "Barcos da Previdência fazem mais de 58 mil atendimentos em 2026",
-      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/barcos-da-previdencia-fazem-mais-de-58-mil-atendimentos-em-2026",
-      "fonte": "Agência Brasil",
-      "quando": "2026-12-24T14:28-03:00"
     },
     {
       "titulo": "Europa: bolsas fecham em alta com bancos e tech em sessão de baixa liquidez na véspera de Natal",
@@ -679,18 +686,6 @@
       "link": "https://www.seudinheiro.com/2026/bolsa-dolar/empresa-que-mais-pagou-dividendos-em-2026-distribuiu-cinco-vezes-o-valor-da-segunda-colocada-veja-o-ranking-do-ibovespa-mazv/",
       "fonte": "Seu Dinheiro",
       "quando": "2026-12-24T08:00-03:00"
-    },
-    {
-      "titulo": "Petróleo cai 3% após Trump descartar ação militar imediata contra Irã",
-      "link": "https://www.moneytimes.com.br/petroleo-cai-3-apos-trump-descartar-acao-militar-imediata-contra-ira/",
-      "fonte": "Money Times",
-      "quando": "2026-12-23T18:25-03:00"
-    },
-    {
-      "titulo": "Fundo imobiliário troca Carrefour e GPA por Assaí, Decathlon e Cobasi: o que está por trás da dança das cadeiras?",
-      "link": "https://www.seudinheiro.com/2026/bolsa-dolar/fundo-imobiliario-troca-carrefour-e-gpa-por-assai-decathlon-e-cobasi-o-que-esta-por-tras-da-danca-das-cadeiras-igdl/",
-      "fonte": "Seu Dinheiro",
-      "quando": "2026-12-23T10:18-03:00"
     }
   ],
   "oficiais": [
@@ -713,9 +708,9 @@
       "quando": "2026-12-18T18:11-03:00"
     }
   ],
-  "fiis_total": 320,
+  "fiis_total": 317,
   "acoes_total": 338,
-  "fundamentos": "em cache",
+  "fundamentos": 469,
   "erros": [
     "Notícias CVM: 404 Client Error: Not Found for url: https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/RSS"
   ]
