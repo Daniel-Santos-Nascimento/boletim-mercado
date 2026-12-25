@@ -1,6 +1,6 @@
 {
   "data_boletim": "2026-12-25",
-  "gerado_em": "2026-12-25T13:20-03:00",
+  "gerado_em": "2026-12-25T19:34-03:00",
   "exemplo": false,
   "juros": {
     "selic": {
@@ -466,18 +466,18 @@
   "cripto": [
     {
       "nome": "Bitcoin",
-      "valor": 279210,
-      "var_pct": -0.88
+      "valor": 281738,
+      "var_pct": 1.26
     },
     {
       "nome": "Ethereum",
-      "valor": 8902.65,
-      "var_pct": -0.69
+      "valor": 8993.06,
+      "var_pct": 1.84
     },
     {
       "nome": "Solana",
-      "valor": 344.69,
-      "var_pct": -1.3
+      "valor": 347.05,
+      "var_pct": 0.32
     }
   ],
   "fatos_relevantes": [
@@ -634,22 +634,22 @@
   ],
   "manchetes": [
     {
-      "titulo": "Day trade: dominar a técnica basta? O que levou 200 traders ao Código Mental",
-      "link": "https://www.infomoney.com.br/mercados/day-trade-mentalidade-traders-nelson-lee-imersao-codigo-mental/",
+      "titulo": "Perdão de dívidas do MEI: entenda quais débitos serão zerados em 2027",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/perdao-de-dividas-do-mei-entenda-quais-debitos-serao-zerados-em-2027",
+      "fonte": "Agência Brasil",
+      "quando": "2026-12-25T17:05-03:00"
+    },
+    {
+      "titulo": "China prepara mais estímulos para 2027 em meio a consumo fraco e tensão com os EUA",
+      "link": "https://www.infomoney.com.br/economia/china-estimulos-economia-2027-tensoes-eua-chips/",
       "fonte": "InfoMoney",
-      "quando": "2026-12-25T12:50-03:00"
+      "quando": "2026-12-25T15:55-03:00"
     },
     {
       "titulo": "Ações caem no Japão e na China no pregão de Natal",
       "link": "https://www.moneytimes.com.br/acoes-caem-no-japao-e-na-china-no-pregao-de-natal-lmrs/",
       "fonte": "Money Times",
       "quando": "2026-12-25T11:31-03:00"
-    },
-    {
-      "titulo": "Expert Trader XP 2027 vem aí: relembre 10 momentos marcantes da primeira edição",
-      "link": "https://www.infomoney.com.br/mercados/expert-trader-xp-2027-destaques-edicao-2026/",
-      "fonte": "InfoMoney",
-      "quando": "2026-12-25T11:00-03:00"
     },
     {
       "titulo": "Saiba regras para trocar e devolver compras de Natal em lojas",
@@ -662,12 +662,6 @@
       "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-divulga-datas-de-pagamento-do-bolsa-familia-2027-veja-datas",
       "fonte": "Agência Brasil",
       "quando": "2026-12-24T17:38-03:00"
-    },
-    {
-      "titulo": "Plataforma P-79 atinge topo de produção diária de 180 mil barris",
-      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/plataforma-p-79-atinge-topo-de-producao-180-mil-barris",
-      "fonte": "Agência Brasil",
-      "quando": "2026-12-24T17:17-03:00"
     },
     {
       "titulo": "Europa: bolsas fecham em alta com bancos e tech em sessão de baixa liquidez na véspera de Natal",
@@ -710,7 +704,7 @@
   ],
   "fiis_total": 317,
   "acoes_total": 338,
-  "fundamentos": 469,
+  "fundamentos": "em cache",
   "erros": [
     "Notícias CVM: 404 Client Error: Not Found for url: https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/RSS"
   ]
