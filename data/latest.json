@@ -1,11 +1,11 @@
 {
-  "data_boletim": "2026-12-28",
-  "gerado_em": "2026-12-28T16:51-03:00",
+  "data_boletim": "2026-12-29",
+  "gerado_em": "2026-12-29T00:30-03:00",
   "exemplo": false,
   "juros": {
     "selic": {
       "valor": 13.75,
-      "data": "2026-12-28",
+      "data": "2026-12-29",
       "hist": [
         15.0,
         15.0,
@@ -156,7 +156,6 @@
       "data": "2026-12-28",
       "var_pct": -0.15,
       "hist": [
-        5.6518,
         5.7324,
         5.7851,
         5.8102,
@@ -193,7 +192,6 @@
       "data": "2026-12-28",
       "var_pct": -0.39,
       "hist": [
-        6.2334,
         6.3102,
         6.3659,
         6.372,
@@ -228,8 +226,8 @@
   },
   "bolsa": {
     "ibov": {
-      "valor": 166769.27,
-      "var_pct": -0.13,
+      "valor": 166996.88,
+      "var_pct": 0.01,
       "data": "2026-12-28",
       "hist": [
         178348.24,
@@ -250,12 +248,12 @@
         167388.4,
         165944.87,
         166987.43,
-        166806.4531
+        166996.88
       ]
     },
     "ifix": {
-      "valor": 3614.01,
-      "var_pct": -0.35,
+      "valor": 3607.95,
+      "var_pct": -0.52,
       "data": "2026-12-28",
       "hist": [
         3691.1,
@@ -275,7 +273,8 @@
         3468.77,
         3548.22,
         3561.16,
-        3626.87
+        3626.87,
+        3607.95
       ]
     }
   },
@@ -331,83 +330,83 @@
       {
         "ticker": "MGLU3",
         "nome": "Magazine Luiza",
-        "preco": 9.63,
-        "var_pct": 7.48,
-        "financeiro": 443967075.00000006,
+        "preco": 10.07,
+        "var_pct": 12.39,
+        "financeiro": 585587619.0,
         "logo": "https://icons.brapi.dev/icons/MGLU3.svg"
       },
       {
         "ticker": "PCAR3",
         "nome": "Cia Brasileira de Distribuicao",
-        "preco": 4.05,
-        "var_pct": 5.74,
-        "financeiro": 20861955.0,
+        "preco": 4.19,
+        "var_pct": 9.4,
+        "financeiro": 35061082.0,
         "logo": "https://icons.brapi.dev/icons/PCAR3.svg"
       },
       {
         "ticker": "CSNA3",
         "nome": "Cia Siderurgica Nacional",
-        "preco": 3.1,
-        "var_pct": 4.38,
-        "financeiro": 51118070.0,
+        "preco": 3.14,
+        "var_pct": 5.72,
+        "financeiro": 57827182.0,
         "logo": "https://icons.brapi.dev/icons/CSNA3.svg"
       },
       {
         "ticker": "PRIO3",
         "nome": "Prio",
-        "preco": 58.73,
-        "var_pct": 3.89,
-        "financeiro": 741554345.0,
+        "preco": 58.63,
+        "var_pct": 3.71,
+        "financeiro": 843650522.0,
         "logo": "https://icons.brapi.dev/icons/PRIO3.svg"
       },
       {
         "ticker": "BRAV3",
         "nome": "Brava Energia",
-        "preco": 10.94,
-        "var_pct": 1.77,
-        "financeiro": 12902636.0,
+        "preco": 10.93,
+        "var_pct": 1.67,
+        "financeiro": 18282611.0,
         "logo": "https://icons.brapi.dev/icons/BRAV3.svg"
       }
     ],
     "baixas": [
       {
-        "ticker": "MOVI3",
-        "nome": "Movida Participacoes",
-        "preco": 5.48,
-        "var_pct": -13.97,
-        "financeiro": 72717956.0,
-        "logo": "https://icons.brapi.dev/icons/MOVI3.svg"
-      },
-      {
         "ticker": "AZEV3",
         "nome": "Azevedo e Travassos",
-        "preco": 15.58,
-        "var_pct": -9.52,
-        "financeiro": 73649776.0,
+        "preco": 13.8,
+        "var_pct": -19.86,
+        "financeiro": 75165840.0,
         "logo": "https://icons.brapi.dev/icons/AZEV3.svg"
+      },
+      {
+        "ticker": "MOVI3",
+        "nome": "Movida Participacoes",
+        "preco": 5.5,
+        "var_pct": -13.66,
+        "financeiro": 95376600.0,
+        "logo": "https://icons.brapi.dev/icons/MOVI3.svg"
       },
       {
         "ticker": "JSLG3",
         "nome": "Jsl",
-        "preco": 5.63,
-        "var_pct": -8.46,
-        "financeiro": 3425855.0,
+        "preco": 5.69,
+        "var_pct": -7.48,
+        "financeiro": 4244171.0,
         "logo": "https://icons.brapi.dev/icons/JSLG3.svg"
       },
       {
-        "ticker": "BRKM5",
-        "nome": "Braskem",
-        "preco": 1.74,
-        "var_pct": -6.45,
-        "financeiro": 5721990.0,
-        "logo": "https://icons.brapi.dev/icons/BRKM5.svg"
+        "ticker": "KEPL3",
+        "nome": "Kepler Weber",
+        "preco": 6.95,
+        "var_pct": -7.21,
+        "financeiro": 4389620.0,
+        "logo": "https://icons.brapi.dev/icons/KEPL3.svg"
       },
       {
         "ticker": "VULC3",
         "nome": "Vulcabras",
-        "preco": 8.33,
-        "var_pct": -6.3,
-        "financeiro": 27658932.0,
+        "preco": 8.32,
+        "var_pct": -6.41,
+        "financeiro": 36103808.0,
         "logo": "https://icons.brapi.dev/icons/VULC3.svg"
       }
     ],
@@ -415,60 +414,60 @@
       {
         "ticker": "PETR4",
         "nome": "Petroleo Brasileiro Petrobras",
-        "preco": 41.52,
-        "var_pct": 1.17,
-        "financeiro": 1824276696.0000002,
+        "preco": 41.63,
+        "var_pct": 1.44,
+        "financeiro": 2031835410.0000002,
         "logo": "https://icons.brapi.dev/icons/PETR4.svg"
       },
       {
         "ticker": "PRIO3",
         "nome": "Prio",
-        "preco": 58.73,
-        "var_pct": 3.89,
-        "financeiro": 741554345.0,
+        "preco": 58.63,
+        "var_pct": 3.71,
+        "financeiro": 843650522.0,
         "logo": "https://icons.brapi.dev/icons/PRIO3.svg"
-      },
-      {
-        "ticker": "VBBR3",
-        "nome": "Vibra Energia",
-        "preco": 32.25,
-        "var_pct": 0.47,
-        "financeiro": 506034750.0,
-        "logo": "https://icons.brapi.dev/icons/VBBR3.svg"
       },
       {
         "ticker": "MGLU3",
         "nome": "Magazine Luiza",
-        "preco": 9.63,
-        "var_pct": 7.48,
-        "financeiro": 443967075.00000006,
+        "preco": 10.07,
+        "var_pct": 12.39,
+        "financeiro": 585587619.0,
         "logo": "https://icons.brapi.dev/icons/MGLU3.svg"
       },
       {
-        "ticker": "B3SA3",
-        "nome": "B3 Brasil. Bolsa. Balcão",
-        "preco": 15.26,
-        "var_pct": -0.59,
-        "financeiro": 436416162.0,
-        "logo": "https://icons.brapi.dev/icons/B3SA3.svg"
+        "ticker": "VBBR3",
+        "nome": "Vibra Energia",
+        "preco": 32.4,
+        "var_pct": 0.93,
+        "financeiro": 557030520.0,
+        "logo": "https://icons.brapi.dev/icons/VBBR3.svg"
+      },
+      {
+        "ticker": "BBDC4",
+        "nome": "Bco Bradesco",
+        "preco": 14.34,
+        "var_pct": 0.84,
+        "financeiro": 531036012.0,
+        "logo": "https://icons.brapi.dev/icons/BBDC4.svg"
       }
     ]
   },
   "cripto": [
     {
       "nome": "Bitcoin",
-      "valor": 275388,
-      "var_pct": -2.86
+      "valor": 277706,
+      "var_pct": 1.27
     },
     {
       "nome": "Ethereum",
-      "valor": 8782.72,
-      "var_pct": -3.31
+      "valor": 8951.31,
+      "var_pct": 1.6
     },
     {
       "nome": "Solana",
-      "valor": 335.83,
-      "var_pct": -2.76
+      "valor": 340.82,
+      "var_pct": 1.9
     }
   ],
   "fatos_relevantes": [
@@ -547,64 +546,64 @@
   ],
   "manchetes": [
     {
-      "titulo": "Ouro fecha em queda de 1,19% com dólar forte e expectativas de alta de juros nos EUA",
-      "link": "https://www.moneytimes.com.br/ouro-fecha-em-queda-de-119-com-dolar-forte-e-expectativas-de-alta-de-juros-nos-eua-davs/",
-      "fonte": "Money Times",
-      "quando": "2026-12-28T16:12-03:00"
-    },
-    {
-      "titulo": "Taxas do Tesouro Direto reduzem alta em sessão marcada por ataque dos EUA a Cuba",
-      "link": "https://www.infomoney.com.br/onde-investir/tesouro-direto-abertura-fechamento-28122026/",
+      "titulo": "Casas Bahia tem prejuízo de R$ 661 milhões em outubro e diz que “operação encolheu”",
+      "link": "https://www.infomoney.com.br/mercados/casas-bahia-tem-prejuizo-de-r-661-milhoes-em-outubro-e-diz-que-operacao-encolheu/",
       "fonte": "InfoMoney",
-      "quando": "2026-12-28T15:56-03:00"
+      "quando": "2026-12-28T23:11-03:00"
     },
     {
-      "titulo": "Novas regras do Pix: BC exige consentimento e espera de 24 horas para crédito",
-      "link": "https://www.infomoney.com.br/minhas-financas/novas-regras-do-pix-bc-exige-consentimento-e-espera-de-24-horas-para-credito/",
+      "titulo": "Conta de luz deve ficar sem cobrança extra em 2027, projeta CCEE",
+      "link": "https://www.infomoney.com.br/minhas-financas/conta-de-luz-deve-ficar-sem-cobranca-extra-em-2027-projeta-ccee/",
       "fonte": "InfoMoney",
-      "quando": "2026-12-28T15:49-03:00"
+      "quando": "2026-12-28T22:54-03:00"
     },
     {
-      "titulo": "Autônomos de alta renda têm mais tempo para inscrição no CNPJ técnico; entenda",
-      "link": "https://www.infomoney.com.br/minhas-financas/autonomos-de-alta-renda-tem-mais-tempo-para-inscricao-no-cnpj-tecnico-entenda/",
-      "fonte": "InfoMoney",
-      "quando": "2026-12-28T15:29-03:00"
-    },
-    {
-      "titulo": "Mercado eleva previsão de inflação e reduz a de crescimento econômico",
-      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-eleva-previsao-de-inflacao-e-reduz-de-crescimento-economico",
+      "titulo": "Governo propõe avaliação de R$ 547 bilhões em benefícios tributários",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-propoe-avaliacao-de-r-547-bilhoes-em-beneficios-tributarios",
       "fonte": "Agência Brasil",
-      "quando": "2026-12-28T15:13-03:00"
+      "quando": "2026-12-28T19:58-03:00"
     },
     {
-      "titulo": "Bolsas da Europa fecham em alta; Londres não opera e Lisboa vai na contramão",
-      "link": "https://www.moneytimes.com.br/bolsas-da-europa-fecham-em-alta-londres-nao-opera-e-lisboa-vai-na-contramao-jcav/",
+      "titulo": "Bolsas de Nova York fecham em queda na esteira do ataque dos EUA a Cuba",
+      "link": "https://www.moneytimes.com.br/bolsas-de-nova-york-fecham-em-queda-apos-ataque-dos-eua-contra-cuba-davs/",
       "fonte": "Money Times",
-      "quando": "2026-12-28T14:07-03:00"
+      "quando": "2026-12-28T19:03-03:00"
     },
     {
-      "titulo": "Wall Street recua com restrições de chips para a China e crise entre EUA e Cuba",
-      "link": "https://www.moneytimes.com.br/wall-street-recua-com-restricoes-de-chips-para-a-china-e-crise-entre-eua-e-cuba-davs/",
+      "titulo": "Ibovespa supera ataque dos EUA a Cuba e fecha em leve alta com ajuda do Magazine Luiza (MGLU3)",
+      "link": "https://www.moneytimes.com.br/ibovespa-ganha-impulso-com-magazine-luiza-mglu3-e-fecha-em-leve-alta-de-001-apesar-do-ataque-dos-eua-a-cuba-davs/",
       "fonte": "Money Times",
-      "quando": "2026-12-28T12:48-03:00"
+      "quando": "2026-12-28T18:47-03:00"
     },
     {
-      "titulo": "Destaque de CBS aumenta mesmo com adiamento de reforma tributária",
-      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/destaque-de-cbs-aumenta-mesmo-com-adiamento-de-reforma-tributaria",
+      "titulo": "Aeroporto Campo de Marte retoma voos comerciais após 90 anos",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/aeroporto-campo-de-marte-retoma-voos-comerciais-apos-90-anos",
       "fonte": "Agência Brasil",
-      "quando": "2026-12-28T12:27-03:00"
+      "quando": "2026-12-28T18:44-03:00"
+    },
+    {
+      "titulo": "Como montar uma carteira de ETFs — da renda fixa às ações globais",
+      "link": "https://www.seudinheiro.com/2026/bolsa-dolar/como-montar-uma-carteira-de-etfs-da-renda-fixa-as-acoes-globais/",
+      "fonte": "Seu Dinheiro",
+      "quando": "2026-12-28T18:30-03:00"
+    },
+    {
+      "titulo": "Banco Central amplia proteção ao consumidor em empréstimos pelo Pix",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/banco-central-amplia-protecao-ao-consumidor-em-emprestimos-pelo-pix",
+      "fonte": "Agência Brasil",
+      "quando": "2026-12-28T18:08-03:00"
+    },
+    {
+      "titulo": "Petróleo fecha em queda mesmo com ataque dos EUA a Cuba e tensão no Oriente Médio; confira as cotações",
+      "link": "https://www.moneytimes.com.br/petroleo-fecha-em-queda-apesar-de-ataque-dos-eua-a-cuba-e-tensao-no-oriente-medio-davs/",
+      "fonte": "Money Times",
+      "quando": "2026-12-28T17:52-03:00"
     },
     {
       "titulo": "Um IPO solitário e a onda de despedidas na B3: o esvaziamento que marcou a bolsa brasileira em 2026",
       "link": "https://www.seudinheiro.com/2026/bolsa-dolar/um-ipo-solitario-e-a-onda-de-despedidas-na-b3-o-esvaziamento-que-marcou-a-bolsa-brasileira-em-2026-bdap/",
       "fonte": "Seu Dinheiro",
       "quando": "2026-12-28T06:40-03:00"
-    },
-    {
-      "titulo": "Prazo para autônomos de alta renda emitirem CNPJ técnico vai até março",
-      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/prazo-para-autonomos-de-alta-renda-emitirem-cnpj-tecnico-vai-ate-marco",
-      "fonte": "Agência Brasil",
-      "quando": "2026-12-27T15:24-03:00"
     }
   ],
   "oficiais": [
@@ -627,8 +626,8 @@
       "quando": "2026-12-22T18:29-03:00"
     }
   ],
-  "fiis_total": 313,
-  "acoes_total": 337,
+  "fiis_total": 316,
+  "acoes_total": 339,
   "fundamentos": 470,
   "erros": [
     "Notícias CVM: 404 Client Error: Not Found for url: https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/RSS"
