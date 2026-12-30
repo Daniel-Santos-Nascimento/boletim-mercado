@@ -1,6 +1,6 @@
 {
   "data_boletim": "2026-12-30",
-  "gerado_em": "2026-12-30T13:52-03:00",
+  "gerado_em": "2026-12-30T20:23-03:00",
   "exemplo": false,
   "juros": {
     "selic": {
@@ -230,8 +230,8 @@
   },
   "bolsa": {
     "ibov": {
-      "valor": 168387.8,
-      "var_pct": 0.1,
+      "valor": 168104.05,
+      "var_pct": -0.07,
       "data": "2026-12-30",
       "hist": [
         178348.24,
@@ -254,12 +254,12 @@
         166987.43,
         166996.88,
         168224.93,
-        168387.7969
+        168104.0469
       ]
     },
     "ifix": {
-      "valor": 3602.58,
-      "var_pct": -1,
+      "valor": 3625.52,
+      "var_pct": -0.37,
       "data": "2026-12-30",
       "hist": [
         3691.1,
@@ -335,146 +335,146 @@
   "destaques": {
     "altas": [
       {
-        "ticker": "AZEV3",
-        "nome": "Azevedo e Travassos",
-        "preco": 11.03,
-        "var_pct": 9.75,
-        "financeiro": 14415107.0,
-        "logo": "https://icons.brapi.dev/icons/AZEV3.svg"
-      },
-      {
         "ticker": "MBRF3",
         "nome": "Marfrig Global Foods",
-        "preco": 19.89,
-        "var_pct": 7.28,
-        "financeiro": 51618528.0,
+        "preco": 20.01,
+        "var_pct": 7.93,
+        "financeiro": 115791867.00000001,
         "logo": "https://icons.brapi.dev/icons/MBRF3.svg"
       },
       {
-        "ticker": "HBRE3",
-        "nome": "Hbr Realty Empreendimentos Imobiliarios",
-        "preco": 1.54,
-        "var_pct": 5.48,
-        "financeiro": 1475320.0,
-        "logo": "https://icons.brapi.dev/icons/HBRE3.svg"
+        "ticker": "BEEF3",
+        "nome": "Minerva",
+        "preco": 3.79,
+        "var_pct": 4.7,
+        "financeiro": 29181863.0,
+        "logo": "https://icons.brapi.dev/icons/BEEF3.svg"
       },
       {
-        "ticker": "PCAR3",
-        "nome": "Cia Brasileira de Distribuicao",
-        "preco": 4.42,
-        "var_pct": 5.24,
-        "financeiro": 14969656.0,
-        "logo": "https://icons.brapi.dev/icons/PCAR3.svg"
+        "ticker": "ALLD3",
+        "nome": "Allied Tecnologia",
+        "preco": 7.94,
+        "var_pct": 3.79,
+        "financeiro": 5295980.0,
+        "logo": "https://icons.brapi.dev/icons/ALLD3.svg"
       },
       {
-        "ticker": "MGLU3",
-        "nome": "Magazine Luiza",
-        "preco": 8.44,
-        "var_pct": 4.46,
-        "financeiro": 245154992.0,
-        "logo": "https://icons.brapi.dev/icons/MGLU3.svg"
+        "ticker": "AZZA3",
+        "nome": "Azzas 2154",
+        "preco": 14.52,
+        "var_pct": 2.98,
+        "financeiro": 29392836.0,
+        "logo": "https://icons.brapi.dev/icons/AZZA3.svg"
+      },
+      {
+        "ticker": "CASH3",
+        "nome": "Méliuz",
+        "preco": 3.63,
+        "var_pct": 2.83,
+        "financeiro": 2355870.0,
+        "logo": "https://icons.brapi.dev/icons/CASH3.svg"
       }
     ],
     "baixas": [
       {
         "ticker": "ABCB4",
         "nome": "Bco Abc Brasil",
-        "preco": 22.16,
-        "var_pct": -5.76,
-        "financeiro": 10049560.0,
+        "preco": 22.13,
+        "var_pct": -5.89,
+        "financeiro": 16849782.0,
         "logo": "https://icons.brapi.dev/icons/ABCB4.svg"
-      },
-      {
-        "ticker": "LIGT3",
-        "nome": "Light",
-        "preco": 2.24,
-        "var_pct": -4.27,
-        "financeiro": 4543616.0,
-        "logo": "https://icons.brapi.dev/icons/LIGT3.svg"
       },
       {
         "ticker": "JSLG3",
         "nome": "Jsl",
-        "preco": 5.72,
-        "var_pct": -4.03,
-        "financeiro": 1895036.0,
+        "preco": 5.69,
+        "var_pct": -4.53,
+        "financeiro": 5264388.0,
         "logo": "https://icons.brapi.dev/icons/JSLG3.svg"
+      },
+      {
+        "ticker": "BRAV3",
+        "nome": "Brava Energia",
+        "preco": 10.75,
+        "var_pct": -4.02,
+        "financeiro": 28359575.0,
+        "logo": "https://icons.brapi.dev/icons/BRAV3.svg"
       },
       {
         "ticker": "BRSR6",
         "nome": "Bco Estado do Rio Grande do Sul",
-        "preco": 11.61,
-        "var_pct": -3.73,
-        "financeiro": 5858406.0,
+        "preco": 11.63,
+        "var_pct": -3.57,
+        "financeiro": 13857145.0,
         "logo": "https://icons.brapi.dev/icons/BRSR6.svg"
       },
       {
-        "ticker": "SIMH3",
-        "nome": "Simpar",
-        "preco": 5.44,
-        "var_pct": -2.86,
-        "financeiro": 10341440.0,
-        "logo": "https://icons.brapi.dev/icons/SIMH3.svg"
+        "ticker": "LIGT3",
+        "nome": "Light",
+        "preco": 2.26,
+        "var_pct": -3.42,
+        "financeiro": 9772692.0,
+        "logo": "https://icons.brapi.dev/icons/LIGT3.svg"
       }
     ],
     "negociadas": [
       {
         "ticker": "PETR4",
         "nome": "Petroleo Brasileiro Petrobras",
-        "preco": 41.63,
-        "var_pct": -1.14,
-        "financeiro": 334626103.0,
+        "preco": 41.8,
+        "var_pct": -0.74,
+        "financeiro": 982697099.9999999,
         "logo": "https://icons.brapi.dev/icons/PETR4.svg"
-      },
-      {
-        "ticker": "PRIO3",
-        "nome": "Prio",
-        "preco": 59.96,
-        "var_pct": 0.02,
-        "financeiro": 275336320.0,
-        "logo": "https://icons.brapi.dev/icons/PRIO3.svg"
       },
       {
         "ticker": "VALE3",
         "nome": "Vale",
-        "preco": 54.6,
-        "var_pct": -0.44,
-        "financeiro": 259033320.0,
+        "preco": 54.06,
+        "var_pct": -1.42,
+        "financeiro": 683215686.0,
         "logo": "https://icons.brapi.dev/icons/VALE3.svg"
-      },
-      {
-        "ticker": "MGLU3",
-        "nome": "Magazine Luiza",
-        "preco": 8.44,
-        "var_pct": 4.46,
-        "financeiro": 245154992.0,
-        "logo": "https://icons.brapi.dev/icons/MGLU3.svg"
       },
       {
         "ticker": "ITUB4",
         "nome": "Itau Unibanco Holding",
-        "preco": 39.34,
-        "var_pct": 0.05,
-        "financeiro": 226161726.00000003,
+        "preco": 39.47,
+        "var_pct": 0.38,
+        "financeiro": 502607033.0,
         "logo": "https://icons.brapi.dev/icons/ITUB4.svg"
+      },
+      {
+        "ticker": "PRIO3",
+        "nome": "Prio",
+        "preco": 59.91,
+        "var_pct": -0.07,
+        "financeiro": 424270638.0,
+        "logo": "https://icons.brapi.dev/icons/PRIO3.svg"
+      },
+      {
+        "ticker": "BBAS3",
+        "nome": "Bco Brasil",
+        "preco": 14.82,
+        "var_pct": -0.67,
+        "financeiro": 406229538.0,
+        "logo": "https://icons.brapi.dev/icons/BBAS3.svg"
       }
     ]
   },
   "cripto": [
     {
       "nome": "Bitcoin",
-      "valor": 277473,
-      "var_pct": 1.4
+      "valor": 284658,
+      "var_pct": 4.35
     },
     {
       "nome": "Ethereum",
-      "valor": 8954.63,
-      "var_pct": 2.22
+      "valor": 9058.46,
+      "var_pct": 3.89
     },
     {
       "nome": "Solana",
-      "valor": 339.43,
-      "var_pct": 0.24
+      "valor": 343.22,
+      "var_pct": 1.8
     }
   ],
   "fatos_relevantes": [
@@ -553,58 +553,64 @@
   ],
   "manchetes": [
     {
-      "titulo": "Taxas do Tesouro ampliam queda no último pregão do ano após País fechar vagas formais",
-      "link": "https://www.infomoney.com.br/onde-investir/tesouro-direto-abertura-fechamento-30122026/",
+      "titulo": "7 ações caem mais de 40% em 2026; confira os destaques de baixa do Ibovespa no ano",
+      "link": "https://www.infomoney.com.br/mercados/maiores-quedas-ibovespa-2026/",
       "fonte": "InfoMoney",
-      "quando": "2026-12-30T13:27-03:00"
+      "quando": "2026-12-30T20:22-03:00"
     },
     {
-      "titulo": "BC abre concurso e adota medida que amplia participação feminina",
-      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-abre-concurso-e-adota-medida-que-amplia-participacao-feminina",
+      "titulo": "Nova MP não vale para Mega da Virada e prêmio continua em R$ 1 bilhão",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/nova-mp-nao-vale-para-mega-da-virada-e-premio-continua-em-r-1-bilhao",
       "fonte": "Agência Brasil",
-      "quando": "2026-12-30T13:15-03:00"
+      "quando": "2026-12-30T19:51-03:00"
     },
     {
-      "titulo": "Ibovespa oscila no último pregão do ano com pressão de Petrobras",
-      "link": "https://www.infomoney.com.br/mercados/ibovespa-abertura-fechamento-30122026/",
+      "titulo": "Petrobras prorroga crédito de R$ 2,35 bi à Braskem até março de 2027",
+      "link": "https://www.infomoney.com.br/mercados/petrobras-prorroga-credito-de-r-235-bi-a-braskem-ate-marco-de-2027/",
       "fonte": "InfoMoney",
-      "quando": "2026-12-30T13:03-03:00"
+      "quando": "2026-12-30T19:47-03:00"
     },
     {
-      "titulo": "Seguro-viagem do cartão é suficiente? Veja o que conferir antes de embarcar",
-      "link": "https://www.infomoney.com.br/minhas-financas/seguro-viagem-do-cartao-de-credito-e-suficiente-entenda/",
+      "titulo": "CMN define regras de linha de crédito de R$ 3 bi para companhias aéreas",
+      "link": "https://www.infomoney.com.br/economia/cmn-define-regras-de-linha-de-credito-de-r-3-bi-para-companhias-aereas/",
       "fonte": "InfoMoney",
-      "quando": "2026-12-30T13:00-03:00"
+      "quando": "2026-12-30T19:31-03:00"
     },
     {
-      "titulo": "Lei garante Bolsa Família a trabalhador rural contratado por safra",
-      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/lei-garante-bolsa-familia-trabalhador-rural-contratado-por-safra",
+      "titulo": "Ibovespa cruza a linha de chegada de 2026 no azul, mas sem fôlego para o recorde — ganho no ano passa 4%",
+      "link": "https://www.seudinheiro.com/2026/bolsa-dolar/ibovespa-cruza-a-linha-de-chegada-de-2026-no-azul-mas-sem-folego-para-o-recorde-ganho-no-ano-passa-4-ccgg/",
+      "fonte": "Seu Dinheiro",
+      "quando": "2026-12-30T19:21-03:00"
+    },
+    {
+      "titulo": "Tesouro Selic bate Ibovespa, FIIs e ouro no ranking dos melhores investimentos de 2026; veja a lista",
+      "link": "https://www.moneytimes.com.br/tesouro-selic-bate-ibovespa-fiis-e-ouro-no-ranking-dos-melhores-investimentos-de-2026-mlim/",
+      "fonte": "Money Times",
+      "quando": "2026-12-30T19:01-03:00"
+    },
+    {
+      "titulo": "Bolsas de Nova York recuam após ata do Fed, mas caminham para fechar 2026 no azul",
+      "link": "https://www.moneytimes.com.br/bolsas-de-nova-york-recuam-apos-ata-do-fed-mas-fecham-2026-no-azul-davs/",
+      "fonte": "Money Times",
+      "quando": "2026-12-30T19:01-03:00"
+    },
+    {
+      "titulo": "Ibovespa fecha em queda de 0,07% com cautela após ata do Fed, mas acumula alta de 4,33% em 2026",
+      "link": "https://www.moneytimes.com.br/ibovespa-fecha-em-queda-de-007-com-cautela-apos-ata-do-fed-e-acumula-alta-de-433-davs/",
+      "fonte": "Money Times",
+      "quando": "2026-12-30T18:39-03:00"
+    },
+    {
+      "titulo": "Lei Antidesmatamento da União Europeia entra em vigor e afeta Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/lei-antidesmatamento-da-uniao-europeia-entra-em-vigor-e-afeta-brasil",
       "fonte": "Agência Brasil",
-      "quando": "2026-12-30T12:54-03:00"
+      "quando": "2026-12-30T17:25-03:00"
     },
     {
-      "titulo": "Wall Street opera sem direção única de olho na ata do Fed",
-      "link": "https://www.moneytimes.com.br/wall-street-caminha-sem-direcao-unica-de-olho-na-ata-do-fed-davs/",
-      "fonte": "Money Times",
-      "quando": "2026-12-30T12:17-03:00"
-    },
-    {
-      "titulo": "Brasil perde 12 mil empregos em novembro; saldo do ano é positivo",
-      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-perde-12-mil-empregos-em-novembro-saldo-do-ano-e-positivo",
+      "titulo": "Dívida pública federal sobre 1,82% em novembro e vai a R$ 9,67 tri",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/divida-publica-federal-sobre-182-em-novembro-e-vai-r-967-tri",
       "fonte": "Agência Brasil",
-      "quando": "2026-12-30T12:08-03:00"
-    },
-    {
-      "titulo": "Ibovespa sobe no último pregão do ano com ata do Fed no radar; 5 coisas para saber antes de investir hoje (30)",
-      "link": "https://www.moneytimes.com.br/ibovespa-sobe-no-ultimo-pregao-do-ano-com-ata-do-fed-no-radar-5-coisas-para-saber-antes-de-investir-hoje-30-davs/",
-      "fonte": "Money Times",
-      "quando": "2026-12-30T11:10-03:00"
-    },
-    {
-      "titulo": "FII anuncia compra de galpão logístico por R$ 190 milhões e prevê impacto na cota; Ifix avança",
-      "link": "https://www.moneytimes.com.br/fii-anuncia-compra-de-galpao-logistico-por-r-190-milhoes-e-preve-impacto-na-cota-ifix-avanca-jcav/",
-      "fonte": "Money Times",
-      "quando": "2026-12-30T09:09-03:00"
+      "quando": "2026-12-30T16:51-03:00"
     },
     {
       "titulo": "Queda de até 90% em 2026: os FIIs do IFIX que tombaram — e os poucos que se ‘salvaram’ em 2026",
@@ -639,9 +645,9 @@
       "quando": "2026-12-28T08:34-03:00"
     }
   ],
-  "fiis_total": 314,
-  "acoes_total": 334,
-  "fundamentos": 470,
+  "fiis_total": 315,
+  "acoes_total": 335,
+  "fundamentos": "em cache",
   "erros": [
     "Notícias CVM: 404 Client Error: Not Found for url: https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/RSS"
   ]
