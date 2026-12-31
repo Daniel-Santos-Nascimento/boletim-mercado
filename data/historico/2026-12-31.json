@@ -1,6 +1,6 @@
 {
   "data_boletim": "2026-12-31",
-  "gerado_em": "2026-12-31T14:00-03:00",
+  "gerado_em": "2026-12-31T20:15-03:00",
   "exemplo": false,
   "juros": {
     "selic": {
@@ -463,18 +463,18 @@
   "cripto": [
     {
       "nome": "Bitcoin",
-      "valor": 279958,
-      "var_pct": 0.85
+      "valor": 281308,
+      "var_pct": -1.14
     },
     {
       "nome": "Ethereum",
-      "valor": 9047.42,
-      "var_pct": 1.0
+      "valor": 9114.45,
+      "var_pct": 0.75
     },
     {
       "nome": "Solana",
-      "valor": 338.51,
-      "var_pct": -0.27
+      "valor": 341.17,
+      "var_pct": -0.62
     }
   ],
   "fatos_relevantes": [
@@ -553,28 +553,40 @@
   ],
   "manchetes": [
     {
-      "titulo": "Pedidos de auxílio-desemprego nos EUA sobem 6 mil e chegam a 188 mil",
-      "link": "https://www.infomoney.com.br/mercados/pedidos-de-auxilio-desemprego-nos-eua-sobem-6-mil-e-chegam-a-188-mil/",
+      "titulo": "Ouro fecha dia em alta, mas encerra 2026 como o pior ano desde 2013",
+      "link": "https://www.infomoney.com.br/mercados/ouro-fecha-dia-em-alta-mas-encerra-2026-como-o-pior-ano-desde-2013/",
       "fonte": "InfoMoney",
-      "quando": "2026-12-31T13:19-03:00"
+      "quando": "2026-12-31T17:37-03:00"
     },
     {
-      "titulo": "Aéreas dos EUA pedem que Trump não imponha tarifa de 10% sobre aeronaves brasileiras",
-      "link": "https://www.infomoney.com.br/mercados/aereas-dos-eua-pedem-que-trump-nao-imponha-tarifa-de-10-sobre-aeronaves-brasileiras/",
+      "titulo": "Após ano difícil, bitcoin pode seguir em baixa em 2027, dizem analistas",
+      "link": "https://www.infomoney.com.br/mercados/apos-ano-dificil-bitcoin-pode-seguir-em-baixa-em-2027-dizem-analistas/",
       "fonte": "InfoMoney",
-      "quando": "2026-12-31T12:35-03:00"
+      "quando": "2026-12-31T17:17-03:00"
     },
     {
-      "titulo": "Desoneração da gasolina é prorrogada até 31 de janeiro, com novo valor",
-      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/desoneracao-da-gasolina-e-prorrogada-ate-31-de-janeiro-com-novo-valor",
+      "titulo": "Anac prorroga prazo para obras no Aeroporto de Fernando de Noronha",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/anac-prorroga-prazo-para-obras-no-aeroporto-de-fernando-de-noronha",
       "fonte": "Agência Brasil",
-      "quando": "2026-12-31T11:52-03:00"
+      "quando": "2026-12-31T16:44-03:00"
     },
     {
-      "titulo": "CMN reduz juros para parte de famílias do Minha Casa, Minha Vida",
-      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cmn-reduz-juros-para-parte-de-familias-do-minha-casa-minha-vida",
+      "titulo": "Prazo para exigência de biometria em benefícios sociais é ampliado",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/prazo-para-exigencia-de-biometria-em-beneficios-sociais-e-ampliado",
       "fonte": "Agência Brasil",
-      "quando": "2026-12-31T11:22-03:00"
+      "quando": "2026-12-31T15:47-03:00"
+    },
+    {
+      "titulo": "Argélia, Namíbia, Gabão e Costa Rica abrem mercados para produtos do Brasil",
+      "link": "https://www.infomoney.com.br/mercados/argelia-namibia-gabao-e-costa-rica-abrem-mercados-para-produtos-do-brasil/",
+      "fonte": "InfoMoney",
+      "quando": "2026-12-31T15:27-03:00"
+    },
+    {
+      "titulo": "ONS prepara novas medidas para controlar excedente de energia",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ons-prepara-novas-medidas-para-controlar-excedente-de-energia",
+      "fonte": "Agência Brasil",
+      "quando": "2026-12-31T14:12-03:00"
     },
     {
       "titulo": "Trump impõe tarifa de 15% sobre importações de cobre refinado",
@@ -599,12 +611,6 @@
       "link": "https://www.seudinheiro.com/2026/bolsa-dolar/nem-so-de-petrobras-viveu-a-bolsa-em-2026-estas-5-acoes-subiram-ate-59-e-ha-uma-surpresa-fora-do-radar-do-petroleo-miql/",
       "fonte": "Seu Dinheiro",
       "quando": "2026-12-31T06:12-03:00"
-    },
-    {
-      "titulo": "Brasil alerta que tarifa de 10% sobre aeronaves prejudica EUA",
-      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-alerta-que-tarifa-de-10-sobre-aeronaves-prejudica-eua",
-      "fonte": "Agência Brasil",
-      "quando": "2026-12-30T21:22-03:00"
     },
     {
       "titulo": "Gringos na bolsa: estrangeiros sacam R$ 533 milhões em um dia; saldo do ano é de R$ 8 bilhões",
@@ -641,7 +647,7 @@
   ],
   "fiis_total": 314,
   "acoes_total": 333,
-  "fundamentos": 470,
+  "fundamentos": "em cache",
   "erros": [
     "Notícias CVM: 404 Client Error: Not Found for url: https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/RSS"
   ]
