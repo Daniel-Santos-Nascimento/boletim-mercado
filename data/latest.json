@@ -1,13 +1,12 @@
 {
-  "data_boletim": "2026-12-31",
-  "gerado_em": "2026-12-31T20:15-03:00",
+  "data_boletim": "2027-01-01",
+  "gerado_em": "2027-01-01T14:10-03:00",
   "exemplo": false,
   "juros": {
     "selic": {
       "valor": 13.75,
-      "data": "2026-12-31",
+      "data": "2027-01-01",
       "hist": [
-        15.0,
         15.0,
         15.0,
         15.0,
@@ -155,7 +154,6 @@
       "data": "2026-12-31",
       "var_pct": 0.0,
       "hist": [
-        5.7324,
         5.7851,
         5.8102,
         5.8889,
@@ -194,7 +192,6 @@
       "data": "2026-12-31",
       "var_pct": -0.3,
       "hist": [
-        6.3102,
         6.3659,
         6.372,
         6.4672,
@@ -235,7 +232,6 @@
       "var_pct": -0.07,
       "data": "2026-12-30",
       "hist": [
-        174631.18,
         172625.31,
         170703.08,
         170284.48,
@@ -262,7 +258,6 @@
       "var_pct": -0.37,
       "data": "2026-12-30",
       "hist": [
-        3615.97,
         3617.73,
         3583.26,
         3591.3,
@@ -290,15 +285,15 @@
     "linhas": [
       {
         "indicador": "IPCA (%)",
-        "ano": "2026",
-        "mediana": 5.2133,
-        "semana_anterior": 5.2
-      },
-      {
-        "indicador": "IPCA (%)",
         "ano": "2027",
         "mediana": 5.3818,
         "semana_anterior": 5.3534
+      },
+      {
+        "indicador": "IPCA (%)",
+        "ano": "2028",
+        "mediana": 4.0952,
+        "semana_anterior": 4.02
       },
       {
         "indicador": "Selic (% a.a.)",
@@ -307,10 +302,10 @@
         "semana_anterior": 13.0
       },
       {
-        "indicador": "Dólar (R$)",
-        "ano": "2026",
-        "mediana": 5.675,
-        "semana_anterior": 5.63
+        "indicador": "Selic (% a.a.)",
+        "ano": "2028",
+        "mediana": 11.0,
+        "semana_anterior": 11.0
       },
       {
         "indicador": "Dólar (R$)",
@@ -319,16 +314,22 @@
         "semana_anterior": 5.5068
       },
       {
-        "indicador": "PIB (%)",
-        "ano": "2026",
-        "mediana": 1.6725,
-        "semana_anterior": 1.6974
+        "indicador": "Dólar (R$)",
+        "ano": "2028",
+        "mediana": 5.6,
+        "semana_anterior": 5.6
       },
       {
         "indicador": "PIB (%)",
         "ano": "2027",
         "mediana": 0.6,
         "semana_anterior": 0.6729
+      },
+      {
+        "indicador": "PIB (%)",
+        "ano": "2028",
+        "mediana": 1.6,
+        "semana_anterior": 1.6
       }
     ]
   },
@@ -463,130 +464,63 @@
   "cripto": [
     {
       "nome": "Bitcoin",
-      "valor": 281308,
-      "var_pct": -1.14
+      "valor": 281180,
+      "var_pct": 0.37
     },
     {
       "nome": "Ethereum",
-      "valor": 9114.45,
-      "var_pct": 0.75
+      "valor": 9269.86,
+      "var_pct": 2.56
     },
     {
       "nome": "Solana",
-      "valor": 341.17,
-      "var_pct": -0.62
+      "valor": 348.13,
+      "var_pct": 2.86
     }
   ],
-  "fatos_relevantes": [
-    {
-      "empresa": "Voke S.A.",
-      "assunto": "Conclusão do alongamento de dívidas financeiras",
-      "data": "2026-12-24",
-      "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1604623&numSequencia=1129329&numVersao=1"
-    },
-    {
-      "empresa": "Inepar S.A. Industria E Construcoes Em Recuperacao Judicial",
-      "assunto": "Reunúncia de Membro do Conselho de Administração",
-      "data": "2026-12-24",
-      "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1604658&numSequencia=1129364&numVersao=1"
-    },
-    {
-      "empresa": "Cia Energ Ceara - Coelce",
-      "assunto": "Reconhecimento do direito ao beneficio fiscal Sudene pela Receita Federal",
-      "data": "2026-12-24",
-      "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1604606&numSequencia=1129312&numVersao=1"
-    },
-    {
-      "empresa": "Unipar Carbocloro S.A.",
-      "assunto": "Conclusão da Reorganização Interna de Empresas do Grupo",
-      "data": "2026-12-23",
-      "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1604450&numSequencia=1129156&numVersao=1"
-    },
-    {
-      "empresa": "Prio S.A.",
-      "assunto": "Cancelamento de Ações em Tesouraria, Novo Programa de Recompra de Ações e Distribuição de Dividendos",
-      "data": "2026-12-23",
-      "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1604449&numSequencia=1129155&numVersao=1"
-    },
-    {
-      "empresa": "Eldorado Brasil Celulose S.A.",
-      "assunto": "Eleição de DRI",
-      "data": "2026-12-23",
-      "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1604424&numSequencia=1129130&numVersao=1"
-    },
-    {
-      "empresa": "Cia Siderurgica Nacional",
-      "assunto": "Assinatura de Contrato de Compra e Venda de ações (SPA) da SWT",
-      "data": "2026-12-23",
-      "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1604592&numSequencia=1129298&numVersao=1"
-    },
-    {
-      "empresa": "Brb Banco De Brasilia Sa",
-      "assunto": "Aprovação do PL 2567/2026",
-      "data": "2026-12-23",
-      "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1604603&numSequencia=1129309&numVersao=1"
-    },
-    {
-      "empresa": "Braskem S.A.",
-      "assunto": "Braskem comunica sobre a aprovação da aplicação integral dos direitos antidumping de PE e da prorrogação dos direitos antidumping de PP pelo Gecex",
-      "data": "2026-12-23",
-      "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1604585&numSequencia=1129291&numVersao=1"
-    },
-    {
-      "empresa": "Banco Santander S.A.",
-      "assunto": "Fato Relevante Conjunto - Lançamento das Ofertas",
-      "data": "2026-12-23",
-      "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1604229&numSequencia=1128935&numVersao=1"
-    },
-    {
-      "empresa": "Banco Santander (Brasil) S.A.",
-      "assunto": "Lançamento da Oferta Pública de Ações",
-      "data": "2026-12-23",
-      "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1604221&numSequencia=1128927&numVersao=1"
-    },
-    {
-      "empresa": "Axia Energia S.A.",
-      "assunto": "9ª operação de resgate ou conversão das ações PNC",
-      "data": "2026-12-23",
-      "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1604549&numSequencia=1129255&numVersao=2"
-    }
-  ],
+  "fatos_relevantes": [],
   "manchetes": [
     {
-      "titulo": "Ouro fecha dia em alta, mas encerra 2026 como o pior ano desde 2013",
-      "link": "https://www.infomoney.com.br/mercados/ouro-fecha-dia-em-alta-mas-encerra-2026-como-o-pior-ano-desde-2013/",
+      "titulo": "Petrobras reduz em 20,9% preço médio do Querosene de Aviação a partir de hoje",
+      "link": "https://www.infomoney.com.br/mercados/petrobras-reduz-em-209-preco-medio-do-querosene-de-aviacao-a-partir-de-hoje/",
       "fonte": "InfoMoney",
-      "quando": "2026-12-31T17:37-03:00"
+      "quando": "2027-01-01T13:33-03:00"
     },
     {
-      "titulo": "Após ano difícil, bitcoin pode seguir em baixa em 2027, dizem analistas",
-      "link": "https://www.infomoney.com.br/mercados/apos-ano-dificil-bitcoin-pode-seguir-em-baixa-em-2027-dizem-analistas/",
+      "titulo": "Quem é o ‘Rei do Bolão’? Empresário tornou bolão da Mega em negócio de R$ 57 milhões",
+      "link": "https://www.infomoney.com.br/minhas-financas/rei-do-bolao-o-homem-que-transformou-bolao-da-mega-em-negocio-de-r-57-milhoes/",
       "fonte": "InfoMoney",
-      "quando": "2026-12-31T17:17-03:00"
+      "quando": "2027-01-01T13:08-03:00"
     },
     {
-      "titulo": "Anac prorroga prazo para obras no Aeroporto de Fernando de Noronha",
-      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/anac-prorroga-prazo-para-obras-no-aeroporto-de-fernando-de-noronha",
+      "titulo": "Cartões de crédito terão novas regras a partir de janeiro",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cartoes-de-credito-terao-novas-regras-partir-de-janeiro",
       "fonte": "Agência Brasil",
-      "quando": "2026-12-31T16:44-03:00"
+      "quando": "2027-01-01T12:01-03:00"
     },
     {
-      "titulo": "Prazo para exigência de biometria em benefícios sociais é ampliado",
-      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/prazo-para-exigencia-de-biometria-em-beneficios-sociais-e-ampliado",
+      "titulo": "Salário mínimo de R$ 1.743 passa a valer nesta sexta",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2027-01/salario-minimo-de-r-1743-passa-valer-nesta-sexta",
       "fonte": "Agência Brasil",
-      "quando": "2026-12-31T15:47-03:00"
+      "quando": "2027-01-01T11:17-03:00"
     },
     {
-      "titulo": "Argélia, Namíbia, Gabão e Costa Rica abrem mercados para produtos do Brasil",
-      "link": "https://www.infomoney.com.br/mercados/argelia-namibia-gabao-e-costa-rica-abrem-mercados-para-produtos-do-brasil/",
-      "fonte": "InfoMoney",
-      "quando": "2026-12-31T15:27-03:00"
+      "titulo": "Mercado de opções pode ser desafiador, mas oferece potencial de retornos expressivos; veja como buscar ganhos",
+      "link": "https://www.seudinheiro.com/2027/bolsa-dolar/mercado-de-opcoes-pode-ser-desafiador-mas-oferece-potencial-de-retornos-expressivos-veja-como-buscar-ganhos-lbrdbb128/",
+      "fonte": "Seu Dinheiro",
+      "quando": "2027-01-01T10:00-03:00"
     },
     {
-      "titulo": "ONS prepara novas medidas para controlar excedente de energia",
-      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ons-prepara-novas-medidas-para-controlar-excedente-de-energia",
+      "titulo": "Salário-paternidade pode ser pedido a partir desta sexta; entenda",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/salario-paternidade-pode-ser-pedido-partir-desta-sexta-entenda",
       "fonte": "Agência Brasil",
-      "quando": "2026-12-31T14:12-03:00"
+      "quando": "2027-01-01T10:00-03:00"
+    },
+    {
+      "titulo": "Índices de ações em Wall Street encerram ano com menores ganhos desde 2022",
+      "link": "https://www.moneytimes.com.br/indices-de-acoes-caem-pelo-quarto-dia-em-wall-street-e-encerram-ano-com-menores-ganhos-desde-2022-mazv/",
+      "fonte": "Money Times",
+      "quando": "2027-01-01T08:49-03:00"
     },
     {
       "titulo": "Trump impõe tarifa de 15% sobre importações de cobre refinado",
@@ -611,18 +545,6 @@
       "link": "https://www.seudinheiro.com/2026/bolsa-dolar/nem-so-de-petrobras-viveu-a-bolsa-em-2026-estas-5-acoes-subiram-ate-59-e-ha-uma-surpresa-fora-do-radar-do-petroleo-miql/",
       "fonte": "Seu Dinheiro",
       "quando": "2026-12-31T06:12-03:00"
-    },
-    {
-      "titulo": "Gringos na bolsa: estrangeiros sacam R$ 533 milhões em um dia; saldo do ano é de R$ 8 bilhões",
-      "link": "https://www.moneytimes.com.br/b3-investidores-estrangeiros-retiram-r-533-mi-da-bolsa-em-28-12-saldo-do-ano-e-de-r-8-bi/",
-      "fonte": "Money Times",
-      "quando": "2026-12-30T20:34-03:00"
-    },
-    {
-      "titulo": "Ibovespa cruza a linha de chegada de 2026 no azul, mas sem fôlego para o recorde — ganho no ano passa 4%",
-      "link": "https://www.seudinheiro.com/2026/bolsa-dolar/ibovespa-cruza-a-linha-de-chegada-de-2026-no-azul-mas-sem-folego-para-o-recorde-ganho-no-ano-passa-4-ccgg/",
-      "fonte": "Seu Dinheiro",
-      "quando": "2026-12-30T19:21-03:00"
     }
   ],
   "oficiais": [
@@ -645,10 +567,15 @@
       "quando": "2026-12-28T08:34-03:00"
     }
   ],
-  "fiis_total": 314,
-  "acoes_total": 333,
-  "fundamentos": "em cache",
+  "fiis_total": 283,
+  "acoes_total": 332,
+  "fundamentos": 436,
   "erros": [
-    "Notícias CVM: 404 Client Error: Not Found for url: https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/RSS"
+    "CVM fatos relevantes: 404 Client Error: Not Found for url: https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/IPE/DADOS/ipe_cia_aberta_2027.zip",
+    "Notícias CVM: 404 Client Error: Not Found for url: https://www.gov.br/cvm/pt-br/assuntos/noticias/2027/RSS",
+    "FIIs CVM 2027: 404 Client Error: Not Found for url: https://dados.cvm.gov.br/dados/FII/DOC/INF_MENSAL/DADOS/inf_mensal_fii_2027.zip",
+    "Ações FCA 2027: 404 Client Error: Not Found for url: https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2027.zip",
+    "Ações IPE: 404 Client Error: Not Found for url: https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/IPE/DADOS/ipe_cia_aberta_2027.zip",
+    "Fundamentos ITR 2027: 404 Client Error: Not Found for url: https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/ITR/DADOS/itr_cia_aberta_2027.zip"
   ]
 }
