@@ -1,6 +1,6 @@
 {
   "data_boletim": "2027-01-01",
-  "gerado_em": "2027-01-01T14:10-03:00",
+  "gerado_em": "2027-01-01T20:22-03:00",
   "exemplo": false,
   "juros": {
     "selic": {
@@ -464,34 +464,22 @@
   "cripto": [
     {
       "nome": "Bitcoin",
-      "valor": 281180,
-      "var_pct": 0.37
+      "valor": 270813,
+      "var_pct": -3.8
     },
     {
       "nome": "Ethereum",
-      "valor": 9269.86,
-      "var_pct": 2.56
+      "valor": 8877.8,
+      "var_pct": -2.64
     },
     {
       "nome": "Solana",
-      "valor": 348.13,
-      "var_pct": 2.86
+      "valor": 335.98,
+      "var_pct": -1.55
     }
   ],
   "fatos_relevantes": [],
   "manchetes": [
-    {
-      "titulo": "Petrobras reduz em 20,9% preço médio do Querosene de Aviação a partir de hoje",
-      "link": "https://www.infomoney.com.br/mercados/petrobras-reduz-em-209-preco-medio-do-querosene-de-aviacao-a-partir-de-hoje/",
-      "fonte": "InfoMoney",
-      "quando": "2027-01-01T13:33-03:00"
-    },
-    {
-      "titulo": "Quem é o ‘Rei do Bolão’? Empresário tornou bolão da Mega em negócio de R$ 57 milhões",
-      "link": "https://www.infomoney.com.br/minhas-financas/rei-do-bolao-o-homem-que-transformou-bolao-da-mega-em-negocio-de-r-57-milhoes/",
-      "fonte": "InfoMoney",
-      "quando": "2027-01-01T13:08-03:00"
-    },
     {
       "titulo": "Cartões de crédito terão novas regras a partir de janeiro",
       "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cartoes-de-credito-terao-novas-regras-partir-de-janeiro",
@@ -527,24 +515,6 @@
       "link": "https://www.moneytimes.com.br/trump-impoe-tarifa-de-15-sobre-importacoes-de-cobre-refinado/",
       "fonte": "Money Times",
       "quando": "2026-12-31T11:21-03:00"
-    },
-    {
-      "titulo": "As melhores e piores ações de 2026: Petrobras aparece na ponta positiva, mas não está sozinha; CSN e Hapvida afundam",
-      "link": "https://www.moneytimes.com.br/as-melhores-e-piores-acoes-de-2026-petrobras-aparece-na-ponta-positiva-mas-nao-esta-sozinha-csn-e-hapvida-afundam-miql/",
-      "fonte": "Money Times",
-      "quando": "2026-12-31T07:00-03:00"
-    },
-    {
-      "titulo": "Quem apostou nestas 5 ações em 2026 teve pouco a comemorar: os papéis derreteram até 65% na bolsa",
-      "link": "https://www.seudinheiro.com/2026/bolsa-dolar/quem-apostou-nestas-5-acoes-em-2026-teve-pouco-a-comemorar-os-papeis-derreteram-ate-64-na-bolsa-miql/",
-      "fonte": "Seu Dinheiro",
-      "quando": "2026-12-31T06:13-03:00"
-    },
-    {
-      "titulo": "Nem só de Petrobras viveu a bolsa em 2026: estas 5 ações subiram até 68% — e há uma ‘surpresa’ fora do radar do petróleo",
-      "link": "https://www.seudinheiro.com/2026/bolsa-dolar/nem-so-de-petrobras-viveu-a-bolsa-em-2026-estas-5-acoes-subiram-ate-59-e-ha-uma-surpresa-fora-do-radar-do-petroleo-miql/",
-      "fonte": "Seu Dinheiro",
-      "quando": "2026-12-31T06:12-03:00"
     }
   ],
   "oficiais": [
@@ -569,13 +539,12 @@
   ],
   "fiis_total": 283,
   "acoes_total": 332,
-  "fundamentos": 436,
+  "fundamentos": "em cache",
   "erros": [
     "CVM fatos relevantes: 404 Client Error: Not Found for url: https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/IPE/DADOS/ipe_cia_aberta_2027.zip",
     "Notícias CVM: 404 Client Error: Not Found for url: https://www.gov.br/cvm/pt-br/assuntos/noticias/2027/RSS",
     "FIIs CVM 2027: 404 Client Error: Not Found for url: https://dados.cvm.gov.br/dados/FII/DOC/INF_MENSAL/DADOS/inf_mensal_fii_2027.zip",
     "Ações FCA 2027: 404 Client Error: Not Found for url: https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2027.zip",
-    "Ações IPE: 404 Client Error: Not Found for url: https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/IPE/DADOS/ipe_cia_aberta_2027.zip",
-    "Fundamentos ITR 2027: 404 Client Error: Not Found for url: https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/ITR/DADOS/itr_cia_aberta_2027.zip"
+    "Ações IPE: 404 Client Error: Not Found for url: https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/IPE/DADOS/ipe_cia_aberta_2027.zip"
   ]
 }
